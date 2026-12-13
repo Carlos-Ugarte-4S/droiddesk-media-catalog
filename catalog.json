@@ -3,7 +3,7 @@
   "title": "DroidDesk Media",
   "notice": "Vista previa local del catálogo de DroidDesk Media.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-13T22:14:29.091Z",
+  "generatedAt": "2026-12-13T22:18:56.506Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -565,6 +565,37 @@
         {
           "provider": "www3.damasfree.com",
           "url": "https://www3.dramasfree.com/es/detail/movie/acx7XB7VSYAhIoBfVE5q6-Home-Alone-2-Lost-in-New-York",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-5721590b22121355",
+      "type": "serie",
+      "title": "Estamos Muertos",
+      "alt_title": "We're so Dead",
+      "year": 2022,
+      "rating": 8,
+      "description": "Estamos muertos, serie coreana de zombies en un instituto.",
+      "status": "disponible",
+      "poster": "images/asset-a2a4aa71e768020a3768fa96dc69bed1b8cf8effc9ca3f0c4561be583fdb6a85.webp",
+      "backdrop": null,
+      "categories": [
+        "Series"
+      ],
+      "genres": [
+        "Acción",
+        "Terror"
+      ],
+      "sources": [
+        {
+          "provider": "es.cuevana4br.com",
+          "url": "https://es.cuevana4br.com/es/detail/drama/u53JNv8F1FAZcoNWUUSe9-All-of-Us-Are-Dead/1",
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "1080p FHD",
