@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "title": "DroidDesk Media",
+  "notice": "Vista previa local del catálogo de DroidDesk Media.",
+  "featuredId": "media-2c2140ca376566dc",
+  "generatedAt": "2026-12-13T19:20:55.116Z",
+  "media": [
+    {
+      "id": "media-2c2140ca376566dc",
+      "type": "pelicula",
+      "title": "El Señor de los Anillos: La Comunidad del Anillo",
+      "alt_title": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": 2001,
+      "rating": 9.2,
+      "description": "Un tímido hobbit de la Comarca y ocho compañeros emprenden un viaje para destruir el poderoso Anillo Único y salvar a la Tierra Media de Sauron.",
+      "status": "disponible",
+      "poster": "images/asset-3c0a992044263473a10df8e0b96ace3853716f05796d3d707cfccc55be40fd2b.webp",
+      "backdrop": null,
+      "categories": [
+        "Películas"
+      ],
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Fantasía"
+      ],
+      "sources": [
+        {
+          "provider": "ww20.231moviesfree.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/movie/sWwlkIdfpWzMNj0hFVQUc-The-Lord-of-the-Rings-The-Fellowship-of-the-Ring",
+          "language": "Español Latino",
+          "audioVariant": "Español",
+          "quality": "720p",
+          "subtitles": [
+            "Sin Subtitulos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-cb0751b9e1e0aefc",
+      "type": "serie",
+      "title": "El mentalista",
+      "alt_title": "La serie del mentalista",
+      "year": 2010,
+      "rating": 7.5,
+      "description": "La serie del mentalista",
+      "status": "disponible",
+      "poster": "images/asset-f206f1cf0f3044947079af1583133ffb6798261f84bb31f010c0db6eb74ceabe.webp",
+      "backdrop": null,
+      "categories": [],
+      "genres": [
+        "Acción"
+      ],
+      "sources": [
+        {
+          "provider": "PlaysPelis",
+          "url": "https://video.playspelis.com/es/detail/drama/PSqI5TSL7DZBEx4RqF1iC-The-Mentalist-Season-3/12",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        },
+        {
+          "provider": "ww20.321.moviesfree.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/drama/0vVMdQiwV5gxnmvPYlWlo-The-Mentalist-Season-1",
+          "language": "Inglés",
+          "audioVariant": "English",
+          "quality": "720p",
+          "subtitles": [
+            "English, Español, Turco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-f6a29530d094fb80",
+      "type": "serie_animada",
+      "title": "Batman La serie Animada",
+      "alt_title": "Batman de los 90",
+      "year": 2026,
+      "rating": 8.9,
+      "description": "La serie animada de Batman ha sido objeto de críticas y opiniones variadas desde su lanzamiento. Algunos han destacado su sofisticación, escritura madura, actuación de voz, banda sonora orquestada, y fidelidad al material fuente. Sin embargo, también se han mencionado críticas por su contenido temático y su enfoque adulto. La serie ha sido clasificada como una de las mejores series de televisión animadas de todos los tiempos por varias revistas y sitios web, lo que refleja su impacto duradero en la cultura popular y su relevancia en la historia de la animación.",
+      "status": "disponible",
+      "poster": "images/asset-628dd61099336d42aa5091601ce106f8b429bb6fd3a330415f28457277b07241.webp",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "Accion"
+      ],
+      "sources": [
+        {
+          "provider": "Flixlat.com",
+          "url": "https://flixlat.com/es/detail/drama/u5H8hqKqwlwKtYE3ohNbF-Batman-The-Animated-Series-Season-3/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        },
+        {
+          "provider": "ww1.123flmsfree",
+          "url": "https://ww1.123flmsfree.com/es/detail/drama/RvVIZF4itvGCGEKpS01Gy-Batman-The-Animated-Series-Season-1",
+          "language": "Inglés",
+          "audioVariant": "English USA",
+          "quality": "720p",
+          "subtitles": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-a0e0db9539f2a792",
+      "type": "serie",
+      "title": "Moises y los diez mandamientos",
+      "alt_title": "Moises y los diez mandamientos( La serie )",
+      "year": 2015,
+      "rating": 7.8,
+      "description": "Moisés y los Diez Mandamientos” es una serie bíblica (2015–2026) que narra la vida de Moisés desde su nacimiento en Egipto, la liberación del pueblo hebreo y la entrega de la Ley en el Monte Sinaí, disponible en plataformas como ViX y Canela TV",
+      "status": "disponible",
+      "poster": "images/asset-d0b80c2cf3e58ce8e4f5b29243f65ec64e6d4a8cb2e7c1f37adaca2204841b5c.jpg",
+      "backdrop": null,
+      "categories": [
+        "Series"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "sources": [
+        {
+          "provider": "Cuevana4br.com",
+          "url": "https://es.cuevana4br.com/es/detail/drama/oV9JNH5XaEixQqNl6QwJ8-Os-Dez-Mandamentos-Season-1/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-78265d51c037e964",
+      "type": "serie_animada",
+      "title": "Avatar: Los Siete Refugios",
+      "year": 2026,
+      "rating": 8.3,
+      "description": "\"Avatar: Los Siete Refugios” es una serie animada estrenada el 9 de octubre de 2026 en Paramount+, creada por Michael Dante DiMartino y Bryan Konietzko, y centrada en Pavi, la nueva Avatar del Reino Tierra 225 años después de Korra",
+      "status": "disponible",
+      "poster": "images/asset-22f770ca4a2af20e9970b2eec80c3acca0906a6ac407f197089fd2da477f4f63.webp",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "Actual",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "cuevana4br.com",
+          "url": "https://es.cuevana4br.com/es/detail/drama/JWQbtME21KgmBWyV0tLLV-Avatar-Seven-Havens-Season-1/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-8adabb6ca0df44b7",
+      "type": "anime",
+      "title": "Naruto",
+      "alt_title": "Naruto: La Serie",
+      "year": 2004,
+      "rating": 7.8,
+      "description": "Naruto es una serie de manga y anime que sigue la historia de Naruto Uzumaki, un ninja adolescente que aspira a convertirse en Hokage, el líder de su aldea. A pesar de ser rechazado por su aldea debido a la presencia del Kyuubi, un demonio demonio, Naruto se esfuerza para demostrar su valía y ser respetado. La serie combina elementos de acción, aventura y reflexión sobre la amistad y la redención.",
+      "status": "disponible",
+      "poster": "images/asset-557bb6a1aeea0e579cd92b60e353834ed7bdcbd0cbb7bc505b448c791b3c6b83.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "123pelicula",
+          "url": "https://ver.123pelicula.com/es/detail/drama/GGCScosEDKZxW5ejPWH9n-Naruto/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-fd060eea85623c7d",
+      "type": "pelicula",
+      "title": "Resident Evil: Noche Cero",
+      "alt_title": "Pelicula de Resident Evil: Noche Cero",
+      "year": 2026,
+      "rating": 8,
+      "description": "Sigue a un desafortunado mensajero encargado de entregar un paquete a un hospital remoto. Pronto se encuentra atrapado en medio de una epidemia y debe luchar contra hordas de criaturas mutantes para sobrevivir.",
+      "status": "disponible",
+      "poster": "images/asset-abecae21245947ff0e2888d6d45f090fe0132b0f13d4c0ec9e8d580f614dbc58.jpg",
+      "backdrop": null,
+      "categories": [
+        "Películas"
+      ],
+      "genres": [
+        "Accion",
+        "Terror"
+      ],
+      "sources": [
+        {
+          "provider": "latino.solo.latino",
+          "url": "https://latino.solo-latino.com/es/detail/movie/gUgAOLaq4gw9vddGRKwXW-Resident-Evil",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        },
+        {
+          "provider": "Latino.com",
+          "url": "https://latino.solo-latino.com/es/detail/movie/XfaCg3tcvkzuVkpRZDd4M-Resident-Evil",
+          "language": "Inglés",
+          "audioVariant": "Audio en Ingles",
+          "quality": "720p",
+          "subtitles": [
+            "Español, Ingles, Portugues"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-353b7f1171411eb4",
+      "type": "pelicula",
+      "title": "Street-Fighter",
+      "alt_title": "Street-Fighter (2026)",
+      "year": 2026,
+      "rating": 5.9,
+      "description": "En 1987, Ryu, nacido en Japón, derrota a Sagat en el primer torneo World Warrior, despertando a la deidad Akuma, quien asesina al mentor de Ryu, Gouken. Este incidente provoca un distanciamiento entre Ryu y su hermano adoptivo, Ken Masters.",
+      "status": "disponible",
+      "poster": "images/asset-316d2c65ab9679f941a2691ac0c454c0106ef79e7a3a28330c69266c1e274068.jpg",
+      "backdrop": null,
+      "categories": [
+        "Películas"
+      ],
+      "genres": [
+        "Acción",
+        "Peleas"
+      ],
+      "sources": [
+        {
+          "provider": "dramasfree.com",
+          "url": "https://www3.dramasfree.com/es/detail/movie/kHVMXSdkBAJOHIYUj6MHQ-Street-Fighter",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-2e0a20700728f265",
+      "type": "serie_animada",
+      "title": "Hellula Boss",
+      "alt_title": "Hellula Boss: La Serie",
+      "year": 2026,
+      "rating": 7.8,
+      "description": "Helluva Boss es una serie animada independiente de comedia musical para adultos creada por Vivienne Medrano (Vivziepop). La serie sigue a Blitzø, el jefe de una empresa de asesinatos en el infierno, y sus empleados Moxxie, Millie y Loona mientras lidian con misiones peligrosas y sus propias relaciones.",
+      "status": "disponible",
+      "poster": "images/asset-033b7b78712a792328abe65aca4dba59dc96066e1f8f231f824b0173d6c6a9b9.webp",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "+18",
+        "Animacion"
+      ],
+      "sources": [
+        {
+          "provider": "cuevana4br.com",
+          "url": "https://es.cuevana4br.com/es/detail/drama/ie8UtE6PffxiwkeKJy4Bp-Helluva-Boss-Season-3/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-23ce742760dd142a",
+      "type": "anime",
+      "title": "Jujutsu Kaisen",
+      "alt_title": "Jujutsu Kaisen: La Serie",
+      "year": 2022,
+      "rating": 7.8,
+      "description": "El universo de Jujutsu Kaisen es el escenario ficticio en el que se desarrollan el manga Jujutsu Kaisen, escrito e ilustrado por Gege Akutami. Se caracteriza por la existencia de las «maldiciones», entidades sobrenaturales originadas a partir de las emociones negativas de los seres humanos, y de los hechiceros de jujutsu, individuos capaces de percibirlas y utilizar energía maldita para combatirlas.",
+      "status": "disponible",
+      "poster": "images/asset-07f2d9a53556283ed91e4f5c3145859a9eab5a0b6a6d652ea71751663b2a5981.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Acción",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "123pelicula.com",
+          "url": "https://ver.123pelicula.com/es/detail/drama/gCt2oc0DFw51NrR5EAVrx-Jujutsu-Kaisen/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-6ff2f91a2dd34a99",
+      "type": "serie_animada",
+      "title": "Los Simpson",
+      "alt_title": "Los Simpson: La Serie",
+      "year": 1990,
+      "rating": 8.8,
+      "description": "Los Simpson sigue a una familia de Springfield cuyo día a día combina caos doméstico y sátira social, abordando con humor temas culturales, políticos y mediáticos. Destaca por su longevidad, múltiples premios, voces icónicas y amplia galería de personajes secundarios. Su ingenio y capacidad de entretener a todas las edades la han convertido en un referente mundial de la animación",
+      "status": "disponible",
+      "poster": "images/asset-9048287cb4f0ae46c7629514088cb64d470bad4455cc3efa8f7f0f72a0575b10.webp",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "Animacion",
+        "Comedia"
+      ],
+      "sources": [
+        {
+          "provider": "video.playspelis.com",
+          "url": "https://video.playspelis.com/es/detail/drama/MNxoJpARCrPHvVPu1ljH1-The-Simpsons-Season-1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-919c2ab3677fd119",
+      "type": "serie",
+      "title": "Juego de Tronos",
+      "alt_title": "Juego de Tronos La Serie de Tv",
+      "year": 2014,
+      "rating": 8.9,
+      "description": "La serie \"Juego de Tornos\" no solo ha sido un éxito en televisión, sino que también ha dado lugar a una amplia variedad de productos, incluyendo juguetes, videojuegos, libros y réplicas de armas y armaduras. Su éxito ha llevado a HBO a considerar la producción de nuevas series inspiradas en la saga literaria de \"Canción de Hielo y Fuego\", lo que podría ofrecer una precuela a los acontecimientos de \"Juego de Tornos\".",
+      "status": "disponible",
+      "poster": "images/asset-8e21e252e2c659fa63bbf688699465bf06d40d61fd4c243d66acc4b8e71975c3.webp",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "Accion"
+      ],
+      "sources": [
+        {
+          "provider": "moviesfree.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/drama/uf5jenYNRHVO6dKZpo3JY-Game-of-Thrones-Season-1/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        },
+        {
+          "provider": "ww20.321moviesfree.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/drama/09UkQN17bRZ0VRMXm6CdN-Game-of-Thrones-Season-1/1",
+          "language": "Inglés",
+          "audioVariant": "Audio Originar Ingles",
+          "quality": "720p",
+          "subtitles": [
+            "Español, Ingles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-1b5d511458711b01",
+      "type": "pelicula",
+      "title": "Godzilla: Minus Zero",
+      "alt_title": "Godzilla: Minus Zero La Pelicula",
+      "year": 2026,
+      "rating": 7.8,
+      "description": "Godzilla Minus Zero es una película Kaijū japonesa escrita, dirigida y con efectos visuales de Takashi Yamazaki. Secuela de Godzilla Minus One (2023), es la 39.ª película de la franquicia Godzilla, la 34.ª película de Toho y la sexta entrega de la era Reiwa de la franquicia.",
+      "status": "disponible",
+      "poster": "images/asset-502e4f2f8b162df8e5500a7467c76bf3ba343c74d18705e641cbb6bffcb6b83a.webp",
+      "backdrop": null,
+      "categories": [
+        "Películas"
+      ],
+      "genres": [
+        "Acción"
+      ],
+      "sources": [
+        {
+          "provider": "PlaysPelis",
+          "url": "https://video.playspelis.com/es/detail/movie/IzOuJ328G1dJeG8JPBIzv-Godzilla-Minus-Zero",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-fada572943d0651d",
+      "type": "serie_animada",
+      "title": "Avatar: La Leyenda de Aang",
+      "alt_title": "Avatar: La Leyenda de Aang (La Serie)",
+      "year": 2005,
+      "rating": 8.9,
+      "description": "Avatar: la leyenda de Aang” es una serie animada estadounidense creada por Michael Dante DiMartino y Bryan Konietzko para Nickelodeon, emitida entre 2005 y 2008 con 3 temporadas y 61 episodios",
+      "status": "disponible",
+      "poster": "images/asset-5f225c79e027b5338f5f107307ed0bfbe8d6a87c99e437ceecc6bb5b92443250.jpg",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "Animacion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "cuevana4br.com",
+          "url": "https://es.cuevana4br.com/es/detail/movie/WeB6ccJydFRr96WZQtT5K-The-Legend-of-Aang-The-Last-Airbender",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        },
+        {
+          "provider": "ww20.321moviesfee.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/drama/kpQxyLrbiOvFhf46F6t1G-Avatar-The-Last-Airbender-Season-1/1",
+          "language": "Inglés",
+          "audioVariant": "Audio Original en Ingles",
+          "quality": "720p",
+          "subtitles": [
+            "Español e Ingles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-4b0d9437497859d5",
+      "type": "serie_animada",
+      "title": "Los Vengadores: Los heroes mas poderosos del planeta",
+      "alt_title": "Los Vengadores: Los heroes mas poderosos del planeta la serie",
+      "year": 2010,
+      "rating": 9.1,
+      "description": "Es una serie animada estadounidense basada en el equipo de superhéroes de Marvel Comics, conocida en Hispanoamérica como Los Vengadores: Los héroes más poderosos del planeta y en España como Los Vengadores: Los héroes más poderosos de la Tierra",
+      "status": "disponible",
+      "poster": "images/asset-1f4ced6606d1c3612e8190d2dbba155c20306e3af88a1deeb5f2ef6a06e5e36e.jpg",
+      "backdrop": null,
+      "categories": [
+        "Clásicos de animación",
+        "Series animadas"
+      ],
+      "genres": [
+        "Acción"
+      ],
+      "sources": [
+        {
+          "provider": "moviesfree.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/drama/DmBWE687UMtP1NAi07aVC-The-Avengers-Earths-Mightiest-Heroes-Season-1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    }
+  ]
+}
