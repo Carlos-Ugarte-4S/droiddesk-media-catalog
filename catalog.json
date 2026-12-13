@@ -3,7 +3,7 @@
   "title": "DroidDesk Media",
   "notice": "Vista previa local del catálogo de DroidDesk Media.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-13T22:22:18.322Z",
+  "generatedAt": "2026-12-13T23:10:40.647Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -627,6 +627,131 @@
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-5b5c2f660bf46349",
+      "type": "pelicula",
+      "title": "EL Grinch",
+      "alt_title": "El grinch la pelicula",
+      "year": 2000,
+      "rating": 8,
+      "description": "El Grinch es una criatura verde y gruñona que vive aislada en una montaña y detesta la Navidad. Cansado de ver cómo los habitantes de Villa Quién celebran estas fiestas, decide robar todos sus regalos y decoraciones para acabar con la celebración",
+      "status": "disponible",
+      "poster": "images/asset-ebec0750ca08d6a16590837357714bbbc57cdf9867d8bd4a146f23424d2f7125.webp",
+      "backdrop": null,
+      "categories": [
+        "Películas"
+      ],
+      "genres": [
+        "Comedia",
+        "Navidad"
+      ],
+      "sources": [
+        {
+          "provider": "play.cuevana19.com",
+          "url": "https://play.cuevana19.com/es/detail/movie/k74myg4OgbD5QISCRHcWe-How-the-Grinch-Stole-Christmas",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-bda5e6e5ba92780d",
+      "type": "serie_animada",
+      "title": "Los Simpson",
+      "alt_title": "The Simpson",
+      "year": 1989,
+      "rating": 7.8,
+      "description": "Serie animada que sigue la vida de la familia Simpson, integrada por Homero, Marge, Bart, Lisa y Maggie, quienes viven en la ciudad ficticia de Springfield. A través de situaciones cotidianas, aventuras y acontecimientos absurdos.",
+      "status": "disponible",
+      "poster": "images/asset-4abf60a2576795f198cd0600b4c6c010905ec9f13e6383323d92a8914e8ab93b.webp",
+      "backdrop": null,
+      "categories": [
+        "Clásicos de animación",
+        "Series animadas"
+      ],
+      "genres": [
+        "Animacion",
+        "Satira"
+      ],
+      "sources": [
+        {
+          "provider": "play.cuevana19.com",
+          "url": "https://play.cuevana19.com/es/detail/drama/V9M7HPQjcet11fjXww04X-The-Simpsons-Season-7/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-a3eeebdf71bac106",
+      "type": "serie_animada",
+      "title": "Ben 10",
+      "alt_title": "Ben 10 la serie",
+      "year": 2005,
+      "rating": 7.8,
+      "description": "La serie sigue las aventuras de Ben Tennyson, un niño de 10 años que encuentra un misterioso dispositivo extraterrestre llamado Omnitrix, el cual le permite transformarse en diferentes alienígenas con habilidades especiales.",
+      "status": "disponible",
+      "poster": "images/asset-56d3b6727ac0bfa74a64f421e5601172e12aa5b94d75d01b3a98d1b50fcf9132.webp",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "Accion",
+        "Animacion"
+      ],
+      "sources": [
+        {
+          "provider": "www3.dramasfree.com",
+          "url": "https://www3.dramasfree.com/es/detail/drama/HCq4lPMIFDvvvO722VRv1-Ben-10-Season-1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-5b75a2aadf8000a7",
+      "type": "serie",
+      "title": "Breaking Bad",
+      "alt_title": "Breaking Bad: la serie",
+      "year": 2008,
+      "rating": 9.2,
+      "description": "La serie cuenta la historia de Walter White, un profesor de química que, tras ser diagnosticado con cáncer, decide fabricar y vender metanfetamina junto a su antiguo alumno Jesse Pinkman para asegurar el futuro económico de su familia. A medida que se adentra en el mundo criminal.",
+      "status": "disponible",
+      "poster": "images/asset-64ae7727f26d086396896a7c59d9185bc29d36b93dd0b609040784288c4dd49c.jpg",
+      "backdrop": null,
+      "categories": [
+        "Series"
+      ],
+      "genres": [
+        "Accion",
+        "Drama"
+      ],
+      "sources": [
+        {
+          "provider": "ver.123pelicula.com",
+          "url": "https://ver.123pelicula.com/es/detail/drama/r9VzzJNsLC7sv0LQ7OxCO-Breaking-Bad-Season-1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
           "subtitles": [
             "Español"
           ]
