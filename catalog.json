@@ -3,7 +3,7 @@
   "title": "DroidDesk Media",
   "notice": "Vista previa local del catálogo de DroidDesk Media.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-13T23:10:40.647Z",
+  "generatedAt": "2026-12-13T23:12:22.373Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -367,46 +367,6 @@
           "quality": "720p HD",
           "subtitles": [
             "Español"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "media-919c2ab3677fd119",
-      "type": "serie",
-      "title": "Juego de Tronos",
-      "alt_title": "Juego de Tronos La Serie de Tv",
-      "year": 2014,
-      "rating": 8.9,
-      "description": "La serie \"Juego de Tornos\" no solo ha sido un éxito en televisión, sino que también ha dado lugar a una amplia variedad de productos, incluyendo juguetes, videojuegos, libros y réplicas de armas y armaduras. Su éxito ha llevado a HBO a considerar la producción de nuevas series inspiradas en la saga literaria de \"Canción de Hielo y Fuego\", lo que podría ofrecer una precuela a los acontecimientos de \"Juego de Tornos\".",
-      "status": "disponible",
-      "poster": "images/asset-8e21e252e2c659fa63bbf688699465bf06d40d61fd4c243d66acc4b8e71975c3.webp",
-      "backdrop": null,
-      "categories": [
-        "Series animadas"
-      ],
-      "genres": [
-        "Accion"
-      ],
-      "sources": [
-        {
-          "provider": "moviesfree.com",
-          "url": "https://ww20.321moviesfree.com/es/detail/drama/uf5jenYNRHVO6dKZpo3JY-Game-of-Thrones-Season-1/1",
-          "language": "Español Latino",
-          "audioVariant": "Doblaje Oficial",
-          "quality": "720p HD",
-          "subtitles": [
-            "Español"
-          ]
-        },
-        {
-          "provider": "ww20.321moviesfree.com",
-          "url": "https://ww20.321moviesfree.com/es/detail/drama/09UkQN17bRZ0VRMXm6CdN-Game-of-Thrones-Season-1/1",
-          "language": "Inglés",
-          "audioVariant": "Audio Originar Ingles",
-          "quality": "720p",
-          "subtitles": [
-            "Español, Ingles"
           ]
         }
       ]
