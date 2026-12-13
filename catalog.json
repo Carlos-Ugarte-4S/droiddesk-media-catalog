@@ -3,7 +3,7 @@
   "title": "DroidDesk Media",
   "notice": "Vista previa local del catálogo de DroidDesk Media.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-13T19:20:55.116Z",
+  "generatedAt": "2026-12-13T22:10:40.732Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -504,6 +504,67 @@
         {
           "provider": "moviesfree.com",
           "url": "https://ww20.321moviesfree.com/es/detail/drama/DmBWE687UMtP1NAi07aVC-The-Avengers-Earths-Mightiest-Heroes-Season-1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-b6286107eb92e77a",
+      "type": "pelicula",
+      "title": "Mi Pobre Angelito",
+      "alt_title": "Home Alone",
+      "year": 1994,
+      "rating": 7.8,
+      "description": "Kevin tiene ocho años, una casa vacía y una imaginación sin límites. Abandonado por error en Navidad, convierte la travesura en estrategia militar cuando dos ladrones creen haber encontrado el golpe perfecto. Ingenuidad infantil contra torpeza criminal.",
+      "status": "disponible",
+      "poster": "images/asset-a8b1e98e755afcb8ce71c6cf99c4e8f7fdba6530712603e1aa8a04d82d3772a9.webp",
+      "backdrop": null,
+      "categories": [
+        "Películas"
+      ],
+      "genres": [
+        "Diversion",
+        "Navidad"
+      ],
+      "sources": [
+        {
+          "provider": "www3.damasfree.com",
+          "url": "https://www3.dramasfree.com/es/detail/movie/PVDQlMVPstnQPoNbSzSEY-Home-Alone",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-1fbda280b7a1306a",
+      "type": "pelicula",
+      "title": "Mi pobre angelito 2",
+      "alt_title": "Home alone lost in new york",
+      "year": 1999,
+      "rating": 8,
+      "description": "Mi pobre angelito perdido en nueva york.",
+      "status": "disponible",
+      "poster": "images/asset-6992b8cdd8f308c08d1661496bd796101bd2306dd6f5751118505576a6effb63.jpg",
+      "backdrop": null,
+      "categories": [
+        "Películas"
+      ],
+      "genres": [
+        "Acción"
+      ],
+      "sources": [
+        {
+          "provider": "www3.damasfree.com",
+          "url": "https://www3.dramasfree.com/es/detail/movie/acx7XB7VSYAhIoBfVE5q6-Home-Alone-2-Lost-in-New-York",
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "1080p FHD",

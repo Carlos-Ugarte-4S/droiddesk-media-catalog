@@ -1,6 +1,5 @@
 "use strict";
 
-const PUBLIC_BASE_URL = new URL("./", window.location.href);
 const state = { catalog: [], featured: null, type: "all", category: "all", query: "" };
 const $ = (selector, root = document) => root.querySelector(selector);
 const elements = {
@@ -9,6 +8,8 @@ const elements = {
   search: $("#search"),
   filters: $("#category-filters"),
   empty: $("#empty-state"),
+  emptyTitle: $("#empty-state h3"),
+  emptyDescription: $("#empty-state p"),
   dialog: $("#detail-dialog"),
   detail: $("#detail-content"),
   error: $("#load-error"),
@@ -44,8 +45,8 @@ function text(tag, className, value) {
 
 function localAssetPath(path) {
   if (typeof path !== "string" || !/^images\/[A-Za-z0-9._/-]+$/i.test(path) || path.includes("\\") || path.split("/").includes("..")) return null;
-  const url = new URL(path, PUBLIC_BASE_URL);
-  if (url.origin !== window.location.origin || !url.pathname.startsWith(PUBLIC_BASE_URL.pathname)) return null;
+  const url = new URL(path, window.location.href);
+  if (url.origin !== window.location.origin || !url.pathname.startsWith(new URL(".", window.location.href).pathname)) return null;
   if (!/\.(?:svg|png|jpe?g|webp)$/i.test(url.pathname)) return null;
   return url.href;
 }
@@ -148,6 +149,10 @@ function renderCatalog() {
   elements.grid.replaceChildren(...items.map(createCard));
   elements.count.textContent = `${items.length} ${items.length === 1 ? "título" : "títulos"}`;
   elements.empty.hidden = items.length > 0;
+  if (!state.catalog.length) {
+    elements.emptyTitle.textContent = "Catálogo vacío";
+    elements.emptyDescription.textContent = "Aún no hay películas ni series para mostrar.";
+  }
 }
 
 function addTags(parent, values) {
@@ -264,14 +269,15 @@ function validateCatalog(value) {
 
 async function start() {
   try {
-    const response = await fetch(new URL("catalog.json", PUBLIC_BASE_URL), { cache: "no-store" });
+    const response = await fetch("catalog.json", { cache: "no-store" });
     if (!response.ok) throw new Error("catalog_unavailable");
     const catalog = await response.json();
     if (!validateCatalog(catalog)) throw new Error("catalog_invalid");
     state.catalog = catalog.media;
     renderFilters();
     renderCatalog();
-    updateHero(state.catalog.find(item => item.id === catalog.featuredId) || state.catalog[0]);
+    if (state.catalog.length) updateHero(state.catalog.find(item => item.id === catalog.featuredId) || state.catalog[0]);
+    else $("#hero").hidden = true;
   } catch {
     elements.error.hidden = false;
     elements.heroTitle.textContent = "No se pudo cargar el catálogo";
