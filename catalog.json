@@ -3,7 +3,7 @@
   "title": "DroidDesk Media",
   "notice": "Vista previa local del catálogo de DroidDesk Media.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-14T02:31:29.847Z",
+  "generatedAt": "2026-12-14T18:47:54.290Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -1104,6 +1104,226 @@
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-c5ddfea8dc40b389",
+      "type": "serie_animada",
+      "title": "X-Men 97",
+      "alt_title": "X-Men 97: La Serie",
+      "year": 2024,
+      "rating": 7.9,
+      "description": "Serie animada de Marvel que continúa la historia de los X-Men de los años 90. Tras la partida del Profesor X, los mutantes deben enfrentarse a nuevas amenazas mientras intentan proteger a la humanidad y luchar por la convivencia entre humanos y mutantes. Durante el camino, enfrentarán conflictos, traiciones y desafíos que pondrán a prueba la unión del equipo.",
+      "status": "disponible",
+      "poster": "images/asset-1e47800457c5cdf60002fc24e5546904b6fdc35c703efc3098aa7bd2b40be1ef.webp",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "Acción",
+        "Animacion",
+        "Superheroes"
+      ],
+      "sources": [
+        {
+          "provider": "www3.dramasfree.com",
+          "url": "https://www3.dramasfree.com/es/detail/drama/qfU1GHwS7K433rAYDOkSV-X-Men-97-Season-1/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-07cecec6777c5df4",
+      "type": "anime",
+      "title": "KonoSuba: God's Blessing on This Wonderful World!",
+      "alt_title": "KonoSuba: God's Blessing on This Wonderful World!",
+      "year": 2016,
+      "rating": 8.4,
+      "description": "Anime de comedia y fantasía que sigue a Kazuma Satou, un joven que muere inesperadamente y es enviado a un mundo de fantasía. Allí forma un peculiar grupo de aventureros junto a Aqua, Megumin y Darkness. Juntos vivirán misiones, batallas y situaciones absurdas llenas de humor y aventuras.",
+      "status": "disponible",
+      "poster": "images/asset-9c8688bbc55ba52e024aabce4daeb9b5ca6eb4f2c3b22a9ecf79a5af68b8a1b7.jpg",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Animacion",
+        "Comedia"
+      ],
+      "sources": [
+        {
+          "provider": "ww1.123filmsfree.com",
+          "url": "https://ww1.123flmsfree.com/es/detail/drama/m7mheRwyO7gzIbH1LxRaq-Konosuba-Gods-Blessing-on-This-Wonderful-World/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-72a21f2fb168b5a4",
+      "type": "pelicula",
+      "title": "Godzilla vs Kong",
+      "alt_title": "Godzilla vs King Kong: Pelicula",
+      "year": 2021,
+      "rating": 8.4,
+      "description": "Película de ciencia ficción y acción en la que dos de los monstruos más poderosos del mundo se enfrentan en una batalla épica. Mientras la humanidad intenta descubrir el origen de estos titanes, Godzilla y Kong protagonizan un conflicto que amenaza con destruir ciudades y cambiar el destino del planeta.",
+      "status": "disponible",
+      "poster": "images/asset-bacba8d3f987e328f76f3580db57632abd2a6b387dab8da91f5db309a3c1c067.jpg",
+      "backdrop": null,
+      "categories": [
+        "Películas"
+      ],
+      "genres": [
+        "Accion",
+        "Peleas"
+      ],
+      "sources": [
+        {
+          "provider": "es.cuevana4br.com",
+          "url": "https://es.cuevana4br.com/es/detail/movie/r2C3s7qjuMCcX2aNXUXmi-Godzilla-vs-Kong",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-055072abe94372fa",
+      "type": "pelicula",
+      "title": "X-Men",
+      "alt_title": "X-Men: La Pelicula",
+      "year": 2000,
+      "rating": 8.1,
+      "description": "Película de ciencia ficción y acción basada en los personajes de Marvel. La historia sigue a los mutantes Wolverine y Rogue, quienes se unen a los X-Men, liderados por el Profesor Charles Xavier, para enfrentarse a Magneto y su grupo, que buscan imponer la superioridad mutante sobre la humanidad.",
+      "status": "disponible",
+      "poster": "images/asset-d23b2d1e5299ee0e71b4510d583057b46d6a11049b5fe6b2fe8b1c01b7ed8d30.webp",
+      "backdrop": null,
+      "categories": [
+        "Películas"
+      ],
+      "genres": [
+        "Accion",
+        "Superheroes"
+      ],
+      "sources": [
+        {
+          "provider": "ww20.321moviesfree.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/movie/7XGunDf1914bjOhMP0jgj-X-Men",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-7177d80d0789643e",
+      "type": "pelicula",
+      "title": "Gladiador",
+      "alt_title": "Gladiador (Gladiator)",
+      "year": 2000,
+      "rating": 8.1,
+      "description": "Película épica de acción y drama histórico que sigue a Máximo Décimo Meridio, un honorable general romano que es traicionado por el hijo del emperador y convertido en esclavo. Obligado a luchar como gladiador en el Coliseo, buscará venganza y justicia mientras lucha por recuperar su honor y cumplir su destino.",
+      "status": "disponible",
+      "poster": "images/asset-106655dbef06f96a734d5d1ac2b6bd4995fcba12323be4547b76c64db9e3a9ab.jpg",
+      "backdrop": null,
+      "categories": [
+        "Drama",
+        "Películas"
+      ],
+      "genres": [
+        "Accion",
+        "Drama",
+        "Historica"
+      ],
+      "sources": [
+        {
+          "provider": "video.playspelis.com",
+          "url": "https://video.playspelis.com/es/detail/movie/MgXDzfXuZ4JyuhfVMG9sf-Gladiator",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-3ae3cc3bb210ddb7",
+      "type": "pelicula",
+      "title": "Transformers",
+      "alt_title": "Transformers(2007)",
+      "year": 2007,
+      "rating": 7.5,
+      "description": "Película de ciencia ficción y acción que presenta a los Autobots y Decepticons, dos razas de robots extraterrestres capaces de transformarse en vehículos. Su batalla por un poderoso artefacto llega a la Tierra, donde Sam Witwicky queda involucrado en una guerra que podría determinar el destino de la humanidad.",
+      "status": "disponible",
+      "poster": "images/asset-a86572b141bb0e00ebf88992b6e65fca9f24e900ea96605a37c2e32fd97c7205.webp",
+      "backdrop": null,
+      "categories": [
+        "Películas"
+      ],
+      "genres": [
+        "Accion",
+        "Peleas"
+      ],
+      "sources": [
+        {
+          "provider": "flixlat.com",
+          "url": "https://flixlat.com/es/detail/movie/wcxegJZ7o1HZ4JHtUXgG3-Transformers",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-7f2e1b9949f0e6b7",
+      "type": "pelicula",
+      "title": "Chicos Malos",
+      "alt_title": "Chicos malos (Bad Boys)",
+      "year": 1995,
+      "rating": 7.5,
+      "description": "Película de acción y comedia que sigue a dos detectives de Miami, Mike Lowrey y Marcus Burnett, quienes deben investigar el robo de una importante cantidad de drogas de la policía. Entre persecuciones, tiroteos y situaciones cómicas, ambos deberán trabajar juntos para resolver el caso y atrapar a los responsables.",
+      "status": "disponible",
+      "poster": "images/asset-a2cfe86f90982c014b440cbcf0d0f13ee896e748434c4ceeb43bc4a800cae4ed.jpg",
+      "backdrop": null,
+      "categories": [
+        "Películas"
+      ],
+      "genres": [
+        "Accion",
+        "Peleas"
+      ],
+      "sources": [
+        {
+          "provider": "ww20.321moviesfree.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/movie/i0NIsqAPeE3rk4wUQedC4-Bad-Boys",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
           "subtitles": [
             "Español"
           ]
