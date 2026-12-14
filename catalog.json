@@ -3,7 +3,7 @@
   "title": "DroidDesk Media",
   "notice": "Vista previa local del catálogo de DroidDesk Media.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-13T23:12:22.373Z",
+  "generatedAt": "2026-12-14T02:31:29.847Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -712,6 +712,398 @@
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-f7d061d7b966a76c",
+      "type": "pelicula",
+      "title": "Avengers: EndGame",
+      "alt_title": "Los vengadores: fin del juego",
+      "year": 2019,
+      "rating": 7.8,
+      "description": "Después de que Thanos elimina a la mitad de los seres vivos del universo, los Vengadores sobrevivientes deben encontrar una manera de revertir la devastación. Con la esperanza de recuperar a sus seres queridos, los héroes se reúnen para emprender una última misión que podría cambiar el destino del universo para siempre.",
+      "status": "disponible",
+      "poster": "images/asset-c93d250c21254f26bc6aca06c85d6dff7431c88465f2d377fca8d5633204d6ad.webp",
+      "backdrop": null,
+      "categories": [
+        "Películas"
+      ],
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Superheroes"
+      ],
+      "sources": [
+        {
+          "provider": "play.cuevana19.com",
+          "url": "https://play.cuevana19.com/es/detail/movie/DqSbTb6GQl6FyoZGpYwwc-Avengers-Endgame-Encore",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-dd4b4bd8de22cd56",
+      "type": "pelicula",
+      "title": "Sonic: La pelicula",
+      "alt_title": "Sonic the Hedgehog",
+      "year": 2020,
+      "rating": 7.8,
+      "description": "Sonic, un veloz erizo azul con poderes extraordinarios, llega a la Tierra y debe aprender a adaptarse a la vida humana. Cuando el malvado Dr. Robotnik descubre sus habilidades, intenta capturarlo para aprovechar su poder. Con la ayuda de su nuevo amigo Tom, Sonic deberá escapar y proteger al mundo mientras descubre el verdadero significado de la amistad.",
+      "status": "disponible",
+      "poster": "images/asset-77cb8ecb6c8be88886895d49d7680917271a1c935b64da871eec6e00b149435f.jpg",
+      "backdrop": null,
+      "categories": [
+        "Películas"
+      ],
+      "genres": [
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "video.playspelis.com",
+          "url": "https://video.playspelis.com/es/detail/movie/bcC494VppfDQuKBPdYWwK-Sonic-the-Hedgehog",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-33cce04db4ccc2f9",
+      "type": "serie_animada",
+      "title": "Invencible",
+      "alt_title": "Invencible: La serie",
+      "year": 2021,
+      "rating": 7.8,
+      "description": "Mark Grayson es un adolescente que hereda superpoderes de su padre, Omni-Man, uno de los superhéroes más poderosos del planeta. Al comenzar a desarrollar sus habilidades, Mark descubre que ser un héroe es mucho más peligroso y complicado de lo que imaginaba. Mientras intenta proteger a la humanidad, deberá enfrentar secretos familiares, enemigos poderosos y verdades que cambiarán su vida para siempre.",
+      "status": "disponible",
+      "poster": "images/asset-62bc75cf17b2aeb7d011686e116c07a440e87d6472d971e7ba26a3498eccc961.jpg",
+      "backdrop": null,
+      "categories": [
+        "Series"
+      ],
+      "genres": [
+        "+18",
+        "Animada",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "peliculaplay.com",
+          "url": "https://peliculaplay.com/es/detail/drama/OFDa9VoaIcTId4fEz1pqr-Invincibleanime-Season-1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        },
+        {
+          "provider": "peliculaplay.com",
+          "url": "https://peliculaplay.com/es/detail/drama/c3AweKMtX44IAwuTtmgIp-Invincible/1",
+          "language": "Inglés",
+          "audioVariant": "Audio Original Ingles",
+          "quality": "720p",
+          "subtitles": [
+            "Español, Portugues"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-13e03d6a62be29cf",
+      "type": "pelicula",
+      "title": "La Odisea",
+      "alt_title": "La Odisea: La Pelicula",
+      "year": 2026,
+      "rating": 7.8,
+      "description": "Tras la guerra de Troya, Odiseo emprende un peligroso viaje de regreso a su hogar, Ítaca, donde lo esperan su esposa Penélope y su hijo Telémaco. Durante el recorrido deberá enfrentarse a criaturas mitológicas, dioses y desafíos extraordinarios que pondrán a prueba su valentía, inteligencia y determinación.",
+      "status": "disponible",
+      "poster": "images/asset-ac5b70448af099cde44b930ec21c0d8195803e19162badccfb81f376ea2a4524.jpg",
+      "backdrop": null,
+      "categories": [
+        "Películas"
+      ],
+      "genres": [
+        "Aventura",
+        "Historica"
+      ],
+      "sources": [
+        {
+          "provider": "www3.dramasfree.com",
+          "url": "https://www3.dramasfree.com/es/detail/movie/2r0AgvNy6yM0aJxvEUyq2-The-Odyssey",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-b61c827fc5e384ba",
+      "type": "anime",
+      "title": "Ranma 1/2: Clasico",
+      "alt_title": "Ranma y medio: la serie",
+      "year": 1989,
+      "rating": 7.8,
+      "description": "Ranma Saotome es un joven artista marcial que, debido a una maldición, se transforma en mujer cuando entra en contacto con agua fría y vuelve a ser hombre con agua caliente. Mientras intenta encontrar una cura, debe lidiar con situaciones cómicas, combates de artes marciales y complicadas relaciones amorosas.",
+      "status": "disponible",
+      "poster": "images/asset-35c32b487cca1c28528db96b2ba4852318e4f24a17d38b35e4b8e1cb51a964d0.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime",
+        "Clásicos de animación"
+      ],
+      "genres": [
+        "Anime",
+        "Aventura",
+        "Comedia"
+      ],
+      "sources": [
+        {
+          "provider": "ww1.123filmsfree.com",
+          "url": "https://ww1.123flmsfree.com/es/detail/drama/WgJO6FQ2JZObD9kp6Fdwj-Ranma-%C2%BD/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-ae696ad39c126d17",
+      "type": "anime",
+      "title": "Ranma 1/2",
+      "alt_title": "Ranma 1/2: La Serie",
+      "year": 2024,
+      "rating": 7.8,
+      "description": "Nueva adaptación de la historia de Ranma Saotome, un joven experto en artes marciales que sufre una extraña transformación al entrar en contacto con el agua fría. Entre peleas, rivalidades, enredos románticos y situaciones absurdas, Ranma intenta recuperar su vida normal mientras enfrenta numerosos desafíos junto a Akane Tendo.",
+      "status": "disponible",
+      "poster": "images/asset-9b60e0941b56f35e725e2c63c6ed9eeffadab3d3423da2bafba2594a75a89856.jpg",
+      "backdrop": null,
+      "categories": [
+        "Anime",
+        "Clásicos de animación"
+      ],
+      "genres": [
+        "Anime",
+        "Aventura",
+        "Comedia"
+      ],
+      "sources": [
+        {
+          "provider": "ww20.321moviesfree.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/drama/RO91980aEDZVJC7dzK78V-Ranma-12/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-0d15abc3f480f770",
+      "type": "anime",
+      "title": "Kimetsu No Yaiba",
+      "alt_title": "Demons Slayers",
+      "year": 2019,
+      "rating": 7.8,
+      "description": "Tanjiro Kamado es un joven que, después de que su familia es asesinada por demonios y su hermana Nezuko es transformada en uno de ellos, decide convertirse en cazador de demonios para encontrar una cura y devolverle su humanidad. Durante su aventura, deberá enfrentarse a poderosos enemigos, superar difíciles entrenamientos y descubrir los secretos de los demonios.",
+      "status": "disponible",
+      "poster": "images/asset-6c02c3ce4417e10d1b964611224ca954eb8751f1a87d43f19867b80a909fd4bd.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Anime",
+        "Aventura",
+        "Shonen"
+      ],
+      "sources": [
+        {
+          "provider": "video.playspelis.com",
+          "url": "https://video.playspelis.com/es/detail/drama/fLlJJ08QFlnGTLNPD9uFs-Demon-Slayer-Kimetsu-no-Yaiba",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-2171be3ab59b35d4",
+      "type": "anime",
+      "title": "Devil May Cry",
+      "alt_title": "Devil May Cry: La Serie",
+      "year": 2025,
+      "rating": 7.8,
+      "description": "Dante es un cazador de demonios mitad humano y mitad demonio que se dedica a eliminar criaturas sobrenaturales que amenazan al mundo. Armado con sus habilidades de combate, armas especiales y una actitud despreocupada, deberá enfrentarse a peligrosas fuerzas demoníacas mientras descubre una conspiración que podría desencadenar una guerra entre humanos y demonios.",
+      "status": "disponible",
+      "poster": "images/asset-3f44ce8f73042a3b37ec6d241d6d1489cb3804a6970b01a01097da501bc0e56c.jpg",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Anime",
+        "Aventura",
+        "Shonen"
+      ],
+      "sources": [
+        {
+          "provider": "www3.dramasfreecom",
+          "url": "https://www3.dramasfree.com/es/detail/drama/ixZZVNfcnxikvP0fyE2jx-Devil-May-Cry-Season-1/1",
+          "language": "Español Latino",
+          "audioVariant": "Español",
+          "quality": "720p",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-171cc3726fc26af7",
+      "type": "anime",
+      "title": "Bleach: 1000 Años de Guerra de Sangre",
+      "alt_title": "Bleach Thoudsand Year Blood War",
+      "year": 2022,
+      "rating": 7.8,
+      "description": "Ichigo Kurosaki regresa a la batalla cuando un poderoso enemigo llamado Yhwach y su ejército de Quincy declaran la guerra a la Sociedad de Almas. Los Segadores de Almas deberán enfrentarse a una amenaza que revela secretos ocultos durante mil años. Ichigo tendrá que descubrir la verdad sobre su origen y luchar junto a sus aliados para proteger los tres mundos.",
+      "status": "disponible",
+      "poster": "images/asset-2498ae82bf161297c350c624a958bac86a3911a03cba2960476347da29d43718.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Anime",
+        "Aventura",
+        "Shonen"
+      ],
+      "sources": [
+        {
+          "provider": "latino.solo-latino.com",
+          "url": "https://latino.solo-latino.com/es/detail/drama/9YDOiDnRzpIfVcbrqbaDA-Bleach-Thousand-Year-Blood-War-season-1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-efd488d9bef0069a",
+      "type": "anime",
+      "title": "DanDadan",
+      "alt_title": "DanDadan: La Serie",
+      "year": 2024,
+      "rating": 7.8,
+      "description": "Momo Ayase y Ken Takakura (Okarun) son dos adolescentes que discuten sobre la existencia de fantasmas y extraterrestres. Para demostrar quién tiene razón, se enfrentan a fenómenos paranormales y encuentros con seres sobrenaturales. Pronto descubren que ambos existen y deberán unir fuerzas para combatir amenazas extrañas, mientras desarrollan una amistad llena de situaciones divertidas y aventuras inesperadas.",
+      "status": "disponible",
+      "poster": "images/asset-bc5dd29776aabd6ad2b68b6f31ce66e0e11461cbbb509f9c0d4f5407dbee8029.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Anime",
+        "Aventura",
+        "Shonen"
+      ],
+      "sources": [
+        {
+          "provider": "play.cuevana19.com",
+          "url": "https://play.cuevana19.com/es/detail/drama/Ncr9i1UXv7ITzZPXlplib-Dandadan/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-b93130b38940da0a",
+      "type": "anime",
+      "title": "Loki",
+      "alt_title": "Loki: La Serie",
+      "year": 2021,
+      "rating": 7.8,
+      "description": "Después de escapar con el Teseracto durante los acontecimientos de Avengers: Endgame, Loki es capturado por la Autoridad de Variación Temporal (AVT), una organización encargada de proteger la línea temporal. Obligado a colaborar con ellos, se embarca en una aventura a través del tiempo y distintas realidades, descubriendo secretos sobre el multiverso y enfrentándose a versiones alternativas de sí mismo.",
+      "status": "disponible",
+      "poster": "images/asset-ad6d56d6f78b95d3f4ecc6826615a60229ddaf270b05698443fe025a984594f4.webp",
+      "backdrop": null,
+      "categories": [
+        "Drama",
+        "Series"
+      ],
+      "genres": [
+        "Aventura",
+        "Superheroes"
+      ],
+      "sources": [
+        {
+          "provider": "www3.dramasfree.com",
+          "url": "https://www3.dramasfree.com/es/detail/drama/Yq1I2A6fxl1gj1PvdgrLJ-Loki-Season-1%5BAudio-Latino%5D/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-80ac881e0d41de1d",
+      "type": "anime",
+      "title": "Devilman",
+      "alt_title": "DevilMan: La serie",
+      "year": 2018,
+      "rating": 8,
+      "description": "Akira Fudo es un joven sensible que descubre la existencia de los demonios y termina fusionándose con uno de ellos, Amon, convirtiéndose en Devilman: un ser con poderes demoníacos y corazón humano. En medio de una creciente amenaza sobrenatural, deberá luchar contra criaturas aterradoras mientras intenta proteger a la humanidad y conservar su propia identidad.",
+      "status": "disponible",
+      "poster": "images/asset-93c952db2449490efe0830be754c2340e278e47396502c74457da5947445a986.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Acción",
+        "Shonen"
+      ],
+      "sources": [
+        {
+          "provider": "ww1.123filmsfree.com",
+          "url": "https://ww1.123flmsfree.com/es/detail/drama/jrs19a9QWgv7rmJOYHjNe-Devilman-Crybaby/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
           "subtitles": [
             "Español"
           ]
