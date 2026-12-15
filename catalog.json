@@ -3,7 +3,7 @@
   "title": "DroidDesk Media",
   "notice": "Vista previa local del catálogo de DroidDesk Media.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-15T03:37:04.737Z",
+  "generatedAt": "2026-12-15T09:41:33.122Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -1352,6 +1352,38 @@
         {
           "provider": "ww1.123filmsfree.com",
           "url": "https://ww1.123flmsfree.com/es/detail/movie/zGSuOGqePSkFY7k1pJKry-The-Thing",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-2a5d97594fb09d15",
+      "type": "pelicula",
+      "title": "Sang-Chi: La leyenda los 10 anillos",
+      "alt_title": "Sang-Chi: La leyenda los 10 anillos",
+      "year": 2021,
+      "rating": 7.8,
+      "description": "Película de acción, fantasía y artes marciales de Marvel que sigue a Shang-Chi, un joven experto en combate que intenta dejar atrás su pasado. Sin embargo, se ve obligado a enfrentarse a su padre, líder de una poderosa organización criminal conocida como los Diez Anillos, y descubrir los secretos de su familia.",
+      "status": "disponible",
+      "poster": "images/asset-bb1ecf7f7f510e6939622ea6667b5408c00f95a8a95e67bc80f182c707707471.webp",
+      "backdrop": null,
+      "categories": [
+        "SuperHeroes"
+      ],
+      "genres": [
+        "Acción",
+        "Artes Marciales",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "www.tokyvideo.com",
+          "url": "https://www.tokyvideo.com/es/video/shang-chi-y-la-leyenda-de-los-10-anillos",
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "720p HD",
