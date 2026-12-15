@@ -3,7 +3,7 @@
   "title": "DroidDesk Media",
   "notice": "Vista previa local del catálogo de DroidDesk Media.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-15T09:41:33.122Z",
+  "generatedAt": "2026-12-15T11:46:00.188Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -1389,6 +1389,68 @@
           "quality": "720p HD",
           "subtitles": [
             "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-5400b2a81301f9fa",
+      "type": "pelicula",
+      "title": "Batman Parte 1 (Knightfall)",
+      "alt_title": "Batman: KnightFall part 1",
+      "year": 2026,
+      "rating": 7.8,
+      "description": "Película animada de acción y superhéroes de DC que sigue a Batman mientras intenta recuperar el control de Gotham City después de que Bane libera a los criminales de Arkham Asylum. Agotado física y mentalmente, Bruce Wayne deberá enfrentarse a uno de sus enemigos más peligrosos, quien busca destruirlo y demostrar que incluso el Caballero Oscuro puede caer.",
+      "status": "disponible",
+      "poster": "images/asset-3de0ababf15e54add8493085e6a7200551b340501f3e458f02a5da36adc3a49e.webp",
+      "backdrop": null,
+      "categories": [
+        "SuperHeroes"
+      ],
+      "genres": [
+        "Acción",
+        "Superheroes"
+      ],
+      "sources": [
+        {
+          "provider": "ww20.321moviesfree.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/movie/wqd7yDQ111Hrd0tU5WaQW-Batman-Knightfall-Part-1-Knightfall",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-df559ee31f09df1e",
+      "type": "pelicula",
+      "title": "Batman Parte 2 (Knightfall)",
+      "alt_title": "Batman: Knightfall – Parte 2 (Knightfall)",
+      "year": 2026,
+      "rating": 7.8,
+      "description": "Película animada de acción y superhéroes de DC que sigue a Batman mientras intenta recuperar el control de Gotham City después de que Bane libera a los criminales de Arkham Asylum. Agotado física y mentalmente, Bruce Wayne deberá enfrentarse a uno de sus enemigos más peligrosos, quien busca destruirlo y demostrar que incluso el Caballero Oscuro puede caer",
+      "status": "disponible",
+      "poster": "images/asset-584f2ac9b0ceaad8bdeb85f10f08031559295fcb4b16ad8c53619afd087da1c4.webp",
+      "backdrop": null,
+      "categories": [
+        "SuperHeroes"
+      ],
+      "genres": [
+        "Acción",
+        "Superheroes"
+      ],
+      "sources": [
+        {
+          "provider": "flixlat.com",
+          "url": "https://flixlat.com/es/detail/movie/PbXA8FEo7hSoOSsilTX3R-Batman-Knightfall-Part-2-Knightquest",
+          "language": "Inglés",
+          "audioVariant": "Doblaje Original",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español, English"
           ]
         }
       ]
