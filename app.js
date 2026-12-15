@@ -1,6 +1,9 @@
 "use strict";
 
-const state = { catalog: [], featured: null, type: "all", category: "all", query: "" };
+const state = {
+  catalog: [], featured: null, type: "all", category: "all", query: "",
+  categoryByType: { all: "all", pelicula: "all", series: "all" }
+};
 const $ = (selector, root = document) => root.querySelector(selector);
 const elements = {
   grid: $("#catalog-grid"),
@@ -85,15 +88,14 @@ function posterNode(item, className = "poster-image") {
 
 function renderFilters() {
   elements.filters.replaceChildren();
-  const categories = [...new Set(state.catalog.flatMap(item => Array.isArray(item.categories) ? item.categories : []))]
-    .filter(value => typeof value === "string")
-    .sort((a, b) => a.localeCompare(b, "es"));
+  const categories = window.DroidDeskCategoryFilters.getCategoriesForType(state.catalog, state.type);
   const addChip = (label, value) => {
     const button = text("button", `filter-chip${state.category === value ? " is-active" : ""}`, label);
     button.type = "button";
     button.setAttribute("aria-pressed", String(state.category === value));
     button.addEventListener("click", () => {
       state.category = value;
+      state.categoryByType[state.type] = value;
       renderFilters();
       renderCatalog();
     });
@@ -134,13 +136,10 @@ function createCard(item) {
 }
 
 function filteredItems() {
-  const query = state.query.trim().toLocaleLowerCase("es");
-  return state.catalog.filter(item => {
-    const isMovie = item.type === "pelicula";
-    const typeMatches = state.type === "all" || (state.type === "pelicula" ? isMovie : !isMovie);
-    const categoryMatches = state.category === "all" || (item.categories || []).includes(state.category);
-    const searchText = `${item.title} ${item.description || ""} ${(item.genres || []).join(" ")}`.toLocaleLowerCase("es");
-    return typeMatches && categoryMatches && (!query || searchText.includes(query));
+  return window.DroidDeskCategoryFilters.filterMedia(state.catalog, {
+    type: state.type,
+    category: state.category,
+    query: state.query
   });
 }
 
@@ -290,8 +289,15 @@ $(".main-nav").addEventListener("click", event => {
   const button = event.target.closest("[data-type]");
   if (!button) return;
   state.type = button.dataset.type;
+  state.category = state.categoryByType[state.type] || "all";
+  const availableCategories = window.DroidDeskCategoryFilters.getCategoriesForType(state.catalog, state.type);
+  if (state.category !== "all" && !availableCategories.includes(state.category)) {
+    state.category = "all";
+    state.categoryByType[state.type] = "all";
+  }
   $(".main-nav .is-active")?.classList.remove("is-active");
   button.classList.add("is-active");
+  renderFilters();
   renderCatalog();
 });
 elements.heroDetails.addEventListener("click", () => { if (state.featured) openDetails(state.featured); });
@@ -300,6 +306,7 @@ $("#clear-filters").addEventListener("click", () => {
   state.query = "";
   state.category = "all";
   state.type = "all";
+  state.categoryByType = { all: "all", pelicula: "all", series: "all" };
   elements.search.value = "";
   $(".main-nav .is-active")?.classList.remove("is-active");
   $(".main-nav [data-type='all']").classList.add("is-active");
