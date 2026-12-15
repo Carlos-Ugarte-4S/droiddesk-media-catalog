@@ -3,7 +3,7 @@
   "title": "DroidDesk Media",
   "notice": "Vista previa local del catálogo de DroidDesk Media.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-14T18:47:54.290Z",
+  "generatedAt": "2026-12-15T03:37:04.737Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -1321,6 +1321,37 @@
         {
           "provider": "ww20.321moviesfree.com",
           "url": "https://ww20.321moviesfree.com/es/detail/movie/i0NIsqAPeE3rk4wUQedC4-Bad-Boys",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-798b51fbae9773e1",
+      "type": "pelicula",
+      "title": "La Cosa",
+      "alt_title": "La Cosa(The Thing)",
+      "year": 1982,
+      "rating": 8.5,
+      "description": "- Película de terror y ciencia ficción que sigue a un grupo de investigadores estadounidenses en una estación científica de la Antártida, donde descubren una misteriosa forma de vida extraterrestre capaz de imitar perfectamente a cualquier ser vivo. Aislados y sin saber en quién confiar, deberán luchar por sobrevivir mientras el miedo y la paranoia se apoderan del equipo.",
+      "status": "disponible",
+      "poster": "images/asset-689bd0dff6044bd5349e75387284079289d6ac7ba17cb127f4517aeda8719a29.webp",
+      "backdrop": null,
+      "categories": [
+        "Terror"
+      ],
+      "genres": [
+        "Ciencia ficcion",
+        "Terror"
+      ],
+      "sources": [
+        {
+          "provider": "ww1.123filmsfree.com",
+          "url": "https://ww1.123flmsfree.com/es/detail/movie/zGSuOGqePSkFY7k1pJKry-The-Thing",
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "720p HD",
