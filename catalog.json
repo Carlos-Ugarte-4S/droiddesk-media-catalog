@@ -3,7 +3,7 @@
   "title": "DroidDesk Media",
   "notice": "Vista previa local del catálogo de DroidDesk Media.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-15T11:46:00.188Z",
+  "generatedAt": "2026-12-15T11:51:56.287Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -1451,6 +1451,37 @@
           "quality": "720p HD",
           "subtitles": [
             "Español, English"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-383627a6078364aa",
+      "type": "pelicula",
+      "title": "Thunderbolts",
+      "alt_title": "Thunderbolts: La Pelicula",
+      "year": 2025,
+      "rating": 7.8,
+      "description": "Película de acción y superhéroes de Marvel que reúne a un grupo de antihéroes formado por Yelena Belova, Bucky Barnes, Guardián Rojo, Ghost, Taskmaster y John Walker. Tras caer en una peligrosa trampa organizada por Valentina Allegra de Fontaine, deberán trabajar juntos en una misión que los enfrentará a sus propios pasados y pondrá a prueba su capacidad para convertirse en un verdadero equipo.",
+      "status": "disponible",
+      "poster": "images/asset-17d0ec6aab7165aa337e81c1bdd569dcab61baf1782b96126f5786fd60a8037d.webp",
+      "backdrop": null,
+      "categories": [
+        "SuperHeroes"
+      ],
+      "genres": [
+        "Acción",
+        "Superheroes"
+      ],
+      "sources": [
+        {
+          "provider": "drive.google.com",
+          "url": "https://drive.google.com/file/d/1T08o3Ci7AaVzXDvDIT0Q2oUPWmeq_gLu/view?usp=sharing",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
           ]
         }
       ]
