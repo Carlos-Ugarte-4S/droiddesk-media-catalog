@@ -3,7 +3,7 @@
   "title": "DroidDesk Media Verde",
   "notice": "Vista previa local del catálogo DroidDesk Media Verde.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-16T02:15:33.064Z",
+  "generatedAt": "2026-12-17T15:14:25.603Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -90,7 +90,7 @@
         "Series animadas"
       ],
       "genres": [
-        "Acción"
+        "Accion"
       ],
       "sources": [
         {
@@ -190,7 +190,7 @@
         "Anime"
       ],
       "genres": [
-        "Acción",
+        "Accion",
         "Aventura"
       ],
       "sources": [
@@ -221,7 +221,7 @@
         "Películas"
       ],
       "genres": [
-        "Acción",
+        "Accion",
         "Terror"
       ],
       "sources": [
@@ -671,7 +671,7 @@
         "Series animadas"
       ],
       "genres": [
-        "Acción",
+        "Accion",
         "Animacion"
       ],
       "sources": [
@@ -702,7 +702,7 @@
         "Series"
       ],
       "genres": [
-        "Acción",
+        "Accion",
         "Drama"
       ],
       "sources": [
@@ -1188,7 +1188,7 @@
         "Películas"
       ],
       "genres": [
-        "Acción",
+        "Accion",
         "Peleas"
       ],
       "sources": [
@@ -1219,7 +1219,7 @@
         "Películas"
       ],
       "genres": [
-        "Acción",
+        "Accion",
         "Superheroes"
       ],
       "sources": [
@@ -1251,7 +1251,7 @@
         "Películas"
       ],
       "genres": [
-        "Acción",
+        "Accion",
         "Drama",
         "Historica"
       ],
@@ -1283,7 +1283,7 @@
         "Películas"
       ],
       "genres": [
-        "Acción",
+        "Accion",
         "Peleas"
       ],
       "sources": [
@@ -1314,7 +1314,7 @@
         "Películas"
       ],
       "genres": [
-        "Acción",
+        "Accion",
         "Peleas"
       ],
       "sources": [
@@ -1480,6 +1480,627 @@
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-802a6f95546d4410",
+      "type": "serie",
+      "title": "The Chosen (Los Elegidos)",
+      "alt_title": "The Chosen",
+      "year": 2017,
+      "rating": 8.7,
+      "description": "Serie que relata la vida de Jesús de Nazaret desde la perspectiva de las personas que lo conocieron, mostrando cómo sus enseñanzas, milagros y encuentros transformaron la vida de sus discípulos y de quienes lo rodeaban. A través de una narración emotiva y humana, presenta sus relaciones, desafíos y el comienzo de su misión, ofreciendo una mirada cercana a los acontecimientos del Nuevo Testamento.",
+      "status": "disponible",
+      "poster": "images/asset-d208758abe21ba476574776f59cb0cb20492cc0065a3abfce59811b157b319f9.webp",
+      "backdrop": null,
+      "categories": [
+        "Drama"
+      ],
+      "genres": [
+        "Historica",
+        "Religion"
+      ],
+      "sources": [
+        {
+          "provider": "play.cuevana19.com",
+          "url": "https://play.cuevana19.com/es/detail/drama/TPbvS1LFO5Y120WwvMsRx-The-Chosen-Season-1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-44286a812b020bcd",
+      "type": "anime",
+      "title": "Kaguya-sama: Love Is War",
+      "alt_title": "kaguya-sama: La Serie",
+      "year": 2019,
+      "rating": 8,
+      "description": "Kaguya Shinomiya y Miyuki Shirogane son dos estudiantes brillantes y presidentes del consejo estudiantil de la prestigiosa Academia Shuchiin. Ambos están enamorados, pero su orgullo les impide confesar sus sentimientos. Así comienza una divertida batalla de estrategias, engaños y juegos mentales para conseguir que el otro declare su amor primero.",
+      "status": "disponible",
+      "poster": "images/asset-317941396c5e0ecf0a1dbd84f4458bf46f0e9c21b7b03b038cab37c67c7687cc.jpg",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "sources": [
+        {
+          "provider": "ver1.123pelicula.com",
+          "url": "https://ver.123pelicula.com/es/detail/drama/8cOIX9kHu3F13lX4GYDsU-Kaguya-sama-Love-is-War/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-4df4f3d7ab7f120d",
+      "type": "pelicula",
+      "title": "Kimetsu no Yaiba: Castillo Infinito",
+      "alt_title": "Kimetsu no Yaiba: Castillo Infinito",
+      "year": 2025,
+      "rating": 6.8,
+      "description": "Tras la aparición de Muzan Kibutsuji en la residencia Ubuyashiki, Tanjiro Kamado y los Pilares son arrastrados al Castillo Infinito, la fortaleza de los demonios. Allí comienza la batalla decisiva del Cuerpo de Exterminio de Demonios contra las Lunas Superiores y Muzan, en una lucha que determinará el destino de la humanidad.",
+      "status": "disponible",
+      "poster": "images/asset-340a77daf0310fde33fb5a743c1565e08efcec460bb868d33b9cff9c4d558329.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "ww1.123filmsfree.com",
+          "url": "https://ww1.123flmsfree.com/es/detail/movie/yXWq4MkNl9C18QIdUhUrD-Demon-Slayer-Kimetsu-no-Yaiba-Infinity-Castle",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-628a39b8930f248c",
+      "type": "anime",
+      "title": "Fullmetal Alchemist",
+      "alt_title": "Fullmetal Alchemist",
+      "year": 2003,
+      "rating": 7.8,
+      "description": "Edward y Alphonse Elric son dos hermanos que, tras intentar resucitar a su madre mediante la alquimia, sufren graves consecuencias: Edward pierde un brazo y una pierna, mientras que el alma de Alphonse queda atrapada en una armadura. Juntos emprenden un viaje en busca de la Piedra Filosofal para recuperar sus cuerpos, enfrentándose a secretos, conspiraciones y los peligros de la alquimia.",
+      "status": "disponible",
+      "poster": "images/asset-225847c0e06dec8fffacdf8488dcc0c96cf6ae0e077b0fd68307a04a210297b7.jpg",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "ww1.123filmsfree.com",
+          "url": "https://ww1.123flmsfree.com/es/detail/drama/6Y2kbRSoXxHTEqAXhcQMd-Fullmetal-Alchemist/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-5e159f34436161f1",
+      "type": "anime",
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "alt_title": "Fullmetal Alchemist: Brotherhood",
+      "year": 2009,
+      "rating": 8.8,
+      "description": "Edward y Alphonse Elric son dos hermanos alquimistas que, después de un fallido intento de resucitar a su madre, pierden partes de sus cuerpos. Para recuperarlos, emprenden la búsqueda de la Piedra Filosofal. Durante su aventura descubren una conspiración que amenaza a todo el país y deberán enfrentarse a poderosos enemigos, secretos militares y los límites de la alquimia.",
+      "status": "disponible",
+      "poster": "images/asset-8b97a85f0d10a349e1e2c225fb568a89cb6f5282342c0474eeac040110c5415e.jpg",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "ww1.123filmsfree.com",
+          "url": "https://ver.123pelicula.com/es/detail/drama/LgvtTPVTbC62dgIoBQPzr-Fullmetal-Alchemist-Brotherhood/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-7c81fb1ad0dc46cd",
+      "type": "anime",
+      "title": "Mob Psycho 100",
+      "alt_title": "Mob Psycho 100: Anime",
+      "year": 2016,
+      "rating": 8.8,
+      "description": "Shigeo Kageyama, conocido como Mob, es un estudiante aparentemente común que posee poderes psíquicos extraordinarios. Para llevar una vida normal, intenta controlar sus emociones y ocultar sus habilidades, mientras trabaja como aprendiz de un supuesto médium llamado Reigen Arataka. Sin embargo, cuando sus emociones alcanzan el 100 %, sus poderes se desatan y enfrenta peligrosos espíritus, enemigos y desafíos personales.",
+      "status": "disponible",
+      "poster": "images/asset-4036c9bf1f62693453da9f203528d68f8dfeb6da874782931dffb13582f852a5.jpg",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Comedia"
+      ],
+      "sources": [
+        {
+          "provider": "peliculaplay.com",
+          "url": "https://peliculaplay.com/es/detail/drama/TlcVQ6kE2Dody7UIglvfZ-Mob-Psycho-100",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-d575dbc93777844d",
+      "type": "pelicula",
+      "title": "Ghost in the Shell",
+      "alt_title": "Ghost in the Shell: La Pelicula",
+      "year": 1995,
+      "rating": 8.8,
+      "description": "En un futuro dominado por la tecnología y la inteligencia artificial, la Mayor Motoko Kusanagi, una agente ciborg de la Sección 9, persigue a un misterioso hacker conocido como el Titiritero, capaz de infiltrarse en las mentes cibernéticas y alterar los recuerdos de las personas. Durante la investigación, Motoko comienza a cuestionar su propia identidad, su humanidad y los límites entre el hombre y la máquina.",
+      "status": "disponible",
+      "poster": "images/asset-5d06877c746f8be59252d11f599ad3d31e46314babc01b335e2c48569ee306e5.jpg",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Ciencia ficcion"
+      ],
+      "sources": [
+        {
+          "provider": "es.cuevana4br.com",
+          "url": "https://es.cuevana4br.com/es/detail/movie/Iz9aDpQKQ2SXX146YYk4j-Ghost-in-the-Shell",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-5f40f1ff45285d26",
+      "type": "pelicula",
+      "title": "RoboCop",
+      "alt_title": "RoboCop: La Pelicula",
+      "year": 1987,
+      "rating": 8.8,
+      "description": "En un futuro cercano, Detroit está dominada por la delincuencia y la corrupción empresarial. Tras ser brutalmente asesinado durante una operación policial, el oficial Alex Murphy es convertido en RoboCop, un agente de seguridad cibernético creado por una poderosa corporación. Mientras combate el crimen, comienza a recuperar fragmentos de sus recuerdos y descubre la verdad sobre su pasado.",
+      "status": "disponible",
+      "poster": "images/asset-96b0f80c2bdf41fa0e4fb201643b70c946c6607645c75a6558a8bf09fd308e87.jpg",
+      "backdrop": null,
+      "categories": [
+        "Ciencia ficcion"
+      ],
+      "genres": [
+        "Accion",
+        "Crimen"
+      ],
+      "sources": [
+        {
+          "provider": "latino.solo-latino.com",
+          "url": "https://latino.solo-latino.com/es/detail/movie/8IBRDJDr6XaTutLfbiov9-RoboCop",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-ef5852333542c410",
+      "type": "anime",
+      "title": "One Punch Man",
+      "alt_title": "One Punch Man",
+      "year": 2015,
+      "rating": 7.3,
+      "description": "Saitama es un héroe que puede derrotar a cualquier enemigo con un solo golpe. Aunque posee un poder prácticamente ilimitado, se siente aburrido porque ninguna batalla representa un verdadero desafío. Mientras busca un rival digno de enfrentarlo, conoce a Genos, un joven cyborg que se convierte en su discípulo, y se adentra en el mundo de la Asociación de Héroes, donde deberá demostrar que es mucho más que un hombre calvo con una fuerza extraordinaria.",
+      "status": "disponible",
+      "poster": "images/asset-975e66ffcebf2ea63e8f65cc6f95709120c33742fa9e656877028cb0ccd45baf.jpg",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Comedia"
+      ],
+      "sources": [
+        {
+          "provider": "peliculaplay.com",
+          "url": "https://peliculaplay.com/es/detail/drama/kVCXgas7G8OebT6IBEQWq-One-Punch-Man/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-7962a8faafe235bb",
+      "type": "anime",
+      "title": "Attack on Titan (Shingeki no Kyojin)",
+      "alt_title": "Ataque a los titanes",
+      "year": 2013,
+      "rating": 7.3,
+      "description": "La humanidad vive refugiada dentro de enormes murallas para protegerse de unas criaturas gigantes conocidas como titanes, que devoran personas. Cuando su hogar es destruido, Eren Jaeger, junto con Mikasa Ackerman y Armin Arlert, se une al Cuerpo de Exploración para combatir a los titanes y descubrir los secretos que se esconden detrás de las murallas. Lo que comienza como una lucha por la supervivencia termina revelando una historia llena de misterios, conflictos y decisiones que cambiarán el mundo.",
+      "status": "disponible",
+      "poster": "images/asset-46145b2115587d4e304b0de8fc9aaf5cb2960e934c1c1e039392a24d188ba87d.jpg",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Seinen"
+      ],
+      "sources": [
+        {
+          "provider": "ver.123pelicula.com",
+          "url": "https://ver.123pelicula.com/es/detail/drama/ojtM7nNOQmH6QG5FeJYiQ-Attack-on-Titan-Season-1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-2e57656c9bed847c",
+      "type": "anime",
+      "title": "Samurai X (Rurouni Kenshin)",
+      "alt_title": "Samurai X",
+      "year": 1996,
+      "rating": 7.3,
+      "description": "Durante la era Meiji de Japón, Kenshin Himura es un antiguo asesino legendario conocido como Battōsai, quien después de la guerra promete no volver a matar. Armado con una espada de filo invertido, viaja por el país ayudando a quienes lo necesitan. En su camino conoce a Kaoru Kamiya y a otros compañeros que lo acompañan mientras intenta dejar atrás su violento pasado y encontrar una vida de paz.",
+      "status": "disponible",
+      "poster": "images/asset-93ad68510b6966e6df0129a7608130b3ea49ead850297063ef03e35326edee0e.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "www3.dramesfree.com",
+          "url": "https://www3.dramasfree.com/es/detail/drama/KoDFdDkBD0G7NqFsmZT4y-Rurouni-Kenshin/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-2f0d30667e00a088",
+      "type": "anime",
+      "title": "Neon Genesis Evangelion",
+      "alt_title": "Neon Genesis Evangelion",
+      "year": 1995,
+      "rating": 9.3,
+      "description": "En un mundo devastado por una catástrofe conocida como el Segundo Impacto, la humanidad debe enfrentarse a misteriosas criaturas llamadas Ángeles. Shinji Ikari es convocado por su padre para pilotar el EVA-01, un gigantesco organismo biomecánico diseñado para proteger a la humanidad. Mientras combate junto a Rei Ayanami y Asuka Langley, Shinji enfrenta conflictos emocionales, traumas personales y preguntas profundas sobre la identidad, la soledad y la existencia humana.",
+      "status": "disponible",
+      "poster": "images/asset-a91d0ccc48f7a6aa176857169d83f228e3f20af41283628e5330eda19d6753d6.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Ciencia ficcion",
+        "Mecha"
+      ],
+      "sources": [
+        {
+          "provider": "www3.dramesfree.com",
+          "url": "https://www3.dramasfree.com/es/detail/drama/soo5FABfxxgCvJybO3D1Q-Neon-Genesis-Evangelion/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-2069b152013fa99c",
+      "type": "anime",
+      "title": "Steins;Gate",
+      "alt_title": "Steins Gate",
+      "year": 2011,
+      "rating": 8.3,
+      "description": "Rintarō Okabe es un joven científico que, junto con sus amigos, descubre accidentalmente que un microondas modificado puede enviar mensajes al pasado. Lo que comienza como un experimento divertido se convierte en una peligrosa aventura relacionada con los viajes en el tiempo, las líneas temporales y las consecuencias de alterar el destino. Okabe deberá luchar contra acontecimientos que amenazan a las personas que más quiere.",
+      "status": "disponible",
+      "poster": "images/asset-3e2b6ca4b59123cac7827b9aa46bd139f43a3a991432c830bbedf7e0aab50896.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Ciencia ficcion",
+        "Suspenso"
+      ],
+      "sources": [
+        {
+          "provider": "ww20.321moviesfree.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/drama/1JoXyYAVHNTm05O6NcTtO-SteinsGate/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-176ceea1f8c919a6",
+      "type": "anime",
+      "title": "Hajime no Ippo (Fighting Spirit)",
+      "alt_title": "Espiritu de lucha",
+      "year": 2000,
+      "rating": 8.3,
+      "description": "Ippo Makunouchi es un estudiante tímido que ayuda a su madre en el negocio familiar de pesca y constantemente sufre el acoso de otros jóvenes. Su vida cambia cuando el boxeador profesional Mamoru Takamura lo rescata y lo introduce al mundo del boxeo. Fascinado por este deporte, Ippo comienza un duro entrenamiento para convertirse en un gran boxeador, descubrir qué significa ser fuerte y alcanzar el campeonato japonés.",
+      "status": "disponible",
+      "poster": "images/asset-af0851ad467525bb66d451eb5ccac3ce906af3cb00decff31ecad5023cef1ed5.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Boxeo",
+        "Deporte"
+      ],
+      "sources": [
+        {
+          "provider": "ver.123pelicula.com",
+          "url": "https://ver.123pelicula.com/es/detail/drama/uHlmhak3IhaMo7eYIgxpw-Fighting-Spirit/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-03cd25b0c7a6df29",
+      "type": "anime",
+      "title": "Hajime no Ippo: New Challenger",
+      "alt_title": "Hajime no Ippo: Nuevo Retador",
+      "year": 2009,
+      "rating": 8.3,
+      "description": "Ippo Makunouchi continúa defendiendo su título de campeón japonés de peso pluma mientras sigue entrenando para alcanzar su gran objetivo: enfrentarse a Ichiro Miyata. Mientras tanto, Mamoru Takamura tiene la oportunidad de luchar por el campeonato mundial contra el poderoso Brian Hawk. Entre nuevos desafíos, entrenamientos exigentes y combates emocionantes, los boxeadores deberán demostrar hasta dónde pueden llegar para cumplir sus sueños.",
+      "status": "disponible",
+      "poster": "images/asset-a3b208431a1f63830c0c35e8fc59385b051e584f1797683a4fe92fa0ec0d4052.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Boxeo",
+        "Deporte"
+      ],
+      "sources": [
+        {
+          "provider": "latino.solo-latino.com",
+          "url": "https://latino.solo-latino.com/es/detail/drama/5M4Zg6eorC2QdvPjgaV6Q-Fighting-Spirit-New-Challenger",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-228f12ef280d8a5d",
+      "type": "anime",
+      "title": "Hunter × Hunter (2011)",
+      "alt_title": "Hunter × Hunter",
+      "year": 2011,
+      "rating": 8.5,
+      "description": "Gon Freecss es un niño de 12 años que sueña con convertirse en Hunter, un cazador profesional capaz de realizar misiones extraordinarias, para encontrar a su padre, Ging, quien también es un legendario Hunter. Durante el exigente Examen de Cazador conoce a Killua, Kurapika y Leorio, con quienes desarrolla una gran amistad. Juntos vivirán aventuras llenas de peligros y combates.",
+      "status": "disponible",
+      "poster": "images/asset-ec8b91285de5ff7387f5ef8140dd83e2b2cef7e7d36404dff7c98808747a4f1c.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "peliculaplay.com",
+          "url": "https://peliculaplay.com/es/detail/drama/wsX58hRqSZT40ex2S6xP0-HUNTER%C3%97HUNTER-2011/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-59c4207cbe2ffd78",
+      "type": "anime",
+      "title": "Chainsaw Man",
+      "alt_title": "Chainsaw Man: La Serie",
+      "year": 2022,
+      "rating": 8.5,
+      "description": "Denji es un joven que vive en la pobreza y debe trabajar como cazador de demonios para pagar las enormes deudas heredadas de su padre. Su única compañía es Pochita, un pequeño demonio motosierra con quien mantiene un vínculo especial.",
+      "status": "disponible",
+      "poster": "images/asset-cf47e9e474fa8497d780703eb1d10db582da576e301b99f60057c86c25af200f.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "flixlat.com",
+          "url": "https://flixlat.com/es/detail/drama/HFJYl5VAKn9s38CVNMVXe-Chainsaw-Man/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-2cc6caf42dbb5ae5",
+      "type": "pelicula",
+      "title": "Chainsaw Man: La película – Arco de Reze",
+      "alt_title": "Chainsaw Man: Arco de Reze",
+      "year": 2025,
+      "rating": 6.5,
+      "description": "Después de su encuentro con Makima, Denji conoce a Reze, una misteriosa joven que trabaja en una cafetería. Entre ambos comienza una relación especial, pero detrás de la aparente dulzura de Reze se esconde un secreto peligroso. Mientras se intensifica la guerra entre demonios y cazadores.",
+      "status": "disponible",
+      "poster": "images/asset-e9378bfea3f92464202cdd3fbcb9f2bdd2e38055f585bd85ea7f5d68d298d335.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Animacion"
+      ],
+      "sources": [
+        {
+          "provider": "flixlat.com",
+          "url": "https://flixlat.com/es/detail/movie/lDrHr9gbcwLfENQ1P9YUL-Chainsaw-Man---The-Movie-Reze-Arc",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-6fea082d9e39b7e1",
+      "type": "pelicula",
+      "title": "Mortal Kombat Legends: Scorpion's Revenge",
+      "alt_title": "Mortal Kombat Legends: La Venganza de Scorpion",
+      "year": 2020,
+      "rating": 7.5,
+      "description": "Tras perder a su familia y a su clan durante un ataque de los Lin Kuei, Hanzo Hasashi es enviado al Netherrealm. Allí, el hechicero Quan Chi le ofrece la oportunidad de vengarse y renace como Scorpion. Mientras tanto, Raiden reúne a los mejores guerreros de la Tierra",
+      "status": "disponible",
+      "poster": "images/asset-8f71ffb0ef0360e7888526f7f646c340f605fa4fa29925e4ca63024ab14ce844.webp",
+      "backdrop": null,
+      "categories": [
+        "Animacion"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "ver.123pelicula.com",
+          "url": "https://ver.123pelicula.com/es/detail/movie/JOQUxr2LFCDMJfWYlH6X6-Mortal-Kombat-Legends-Scorpions-Revenge",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-c489b764d9f91305",
+      "type": "pelicula",
+      "title": "Superman",
+      "alt_title": "Superman (2025)",
+      "year": 2025,
+      "rating": 7.5,
+      "description": "Clark Kent intenta encontrar el equilibrio entre su herencia kryptoniana y los valores humanos con los que fue criado en la Tierra. Como Superman, protege a la humanidad y defiende la verdad, la justicia y la esperanza en un mundo cada vez más desconfiado de la bondad.",
+      "status": "disponible",
+      "poster": "images/asset-0bbcce322059dbc52eeb42fe74579cecc4f6155952720329be9f268183512058.webp",
+      "backdrop": null,
+      "categories": [
+        "SuperHeroes"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura",
+        "Fantasía"
+      ],
+      "sources": [
+        {
+          "provider": "peliculaplay.com",
+          "url": "https://peliculaplay.com/es/detail/movie/INpRKzoLtlOSCVg8spbbS-Superman",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
           "subtitles": [
             "Español"
           ]
