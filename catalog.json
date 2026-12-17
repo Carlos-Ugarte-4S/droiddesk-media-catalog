@@ -3,7 +3,7 @@
   "title": "DroidDesk Media Verde",
   "notice": "Vista previa local del catálogo DroidDesk Media Verde.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-17T15:14:25.603Z",
+  "generatedAt": "2026-12-17T20:49:50.985Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -2101,6 +2101,68 @@
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-a0d2e526025ac990",
+      "type": "pelicula",
+      "title": "Jurassic World: Rebirth",
+      "alt_title": "Jurassic World: Rebirth",
+      "year": 2025,
+      "rating": 5.8,
+      "description": "Descripción:\n\nCinco años después de los acontecimientos de Jurassic World Dominion, los dinosaurios supervivientes habitan regiones ecuatoriales aisladas. Una especialista en operaciones encubiertas lidera un equipo en una peligrosa misión hacia una antigua instalación de investigación de Jurassic Park para obtener material genético de tres enormes criaturas.",
+      "status": "disponible",
+      "poster": "images/asset-d0ff3520d9986b0403224c7361abcb62a466e73ac91cd775af2a72ba875af59a.webp",
+      "backdrop": null,
+      "categories": [
+        "Ciencia ficcion"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "drive.google.com",
+          "url": "https://drive.google.com/file/d/1TabZvnVDblIQ9Cy6ElL7tFFjCZ8bW2lJ/view?usp=drive_link",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-869fff9c7563a72b",
+      "type": "pelicula",
+      "title": "Scary Movie 6",
+      "alt_title": "Scary Movie 6",
+      "year": 2026,
+      "rating": 6.8,
+      "description": "Veintiséis años después de escapar de un misterioso asesino enmascarado, Cindy, Brenda, Shorty y Ray vuelven a encontrarse en la mira de un nuevo asesino. Mientras intentan sobrevivir, se ven envueltos en una sucesión de situaciones absurdas que parodian las películas modernas de terror.",
+      "status": "disponible",
+      "poster": "images/asset-14ce41d6ab1c361f48c3ebad59a98e737879d0b0a591797e1c4c586e5209f2cd.webp",
+      "backdrop": null,
+      "categories": [
+        "Comedia"
+      ],
+      "genres": [
+        "Parodia",
+        "Terror"
+      ],
+      "sources": [
+        {
+          "provider": "drive.google.com",
+          "url": "https://drive.google.com/file/d/1CjnQ6ckBl8oeEBeiaMin7O1EpLJW5Jb6/view?usp=drive_link",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
           "subtitles": [
             "Español"
           ]
