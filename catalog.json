@@ -3,7 +3,7 @@
   "title": "DroidDesk Media Verde",
   "notice": "Vista previa local del catálogo DroidDesk Media Verde.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-23T14:38:52.269Z",
+  "generatedAt": "2026-12-23T14:42:04.961Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -556,34 +556,6 @@
         {
           "provider": "es.cuevana4br.com",
           "url": "https://es.cuevana4br.com/es/detail/drama/u53JNv8F1FAZcoNWUUSe9-All-of-Us-Are-Dead/1",
-          "language": "Español Latino",
-          "audioVariant": "Doblaje Oficial",
-          "quality": "1080p FHD",
-          "subtitles": [
-            "Español"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "media-0503cbd24f2c6d31",
-      "type": "anime",
-      "title": "Luna de Miel en Familia",
-      "alt_title": "Luna de miel con la familia",
-      "year": 2022,
-      "rating": 8,
-      "description": "https://www3.dramasfree.com/es/detail/movie/JMVrcy39n5GAFHCxrwUuW-Blended",
-      "status": "disponible",
-      "poster": "images/asset-2db9c105101a7a76b5c936197c75d37641af3cd04f5aea973ca7e1bae7b47d8d.webp",
-      "backdrop": null,
-      "categories": [
-        "Películas"
-      ],
-      "genres": [],
-      "sources": [
-        {
-          "provider": "es.cuevana4br.com",
-          "url": "https://www3.dramasfree.com/es/detail/movie/JMVrcy39n5GAFHCxrwUuW-Blended",
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "1080p FHD",
