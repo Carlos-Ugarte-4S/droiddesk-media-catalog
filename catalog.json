@@ -3,7 +3,7 @@
   "title": "DroidDesk Media Verde",
   "notice": "Vista previa local del catálogo DroidDesk Media Verde.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-17T20:49:50.985Z",
+  "generatedAt": "2026-12-23T14:32:55.240Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -2163,6 +2163,745 @@
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-0dcd1c54d54dd778",
+      "type": "pelicula",
+      "title": "Spider-man: Bran New Day",
+      "alt_title": "Spider-man: Bran New Day",
+      "year": 2026,
+      "rating": 8.1,
+      "description": "Cuatro años después de los acontecimientos de Spider-Man: No Way Home, Peter Parker vive completamente solo en Nueva York. El mundo ha olvidado su existencia, incluidos sus antiguos amigos.",
+      "status": "disponible",
+      "poster": "images/asset-4ca735761305e9f9d1a301460d6a043dcb82e9e18c30e2ca6adb5383d6a321c3.webp",
+      "backdrop": null,
+      "categories": [
+        "SuperHeroes"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "drive.google.com",
+          "url": "https://drive.google.com/file/d/19ObKxWzddPAkpU1prdqcPTztkWhzWHre/view?usp=drive_link",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-73a6f57d3b04d0e5",
+      "type": "pelicula",
+      "title": "Clayface",
+      "alt_title": "Cara de Barro",
+      "year": 2026,
+      "rating": 7.1,
+      "description": "Matt Hagen es un joven que consigue convertirse en una estrella de Hollywood, pero su vida cambia drásticamente cuando un criminal lo deja horriblemente desfigurado. Desesperado por recuperar su apariencia y su carrera, recurre a un tratamiento experimental que le devuelve su antiguo rostro, aunque provoca cambios inesperados en su mente y cuerpo.",
+      "status": "disponible",
+      "poster": "images/asset-06a9998457ebc03ce75278e387dbcff2ba57d036e6e67052040ece0005955269.webp",
+      "backdrop": null,
+      "categories": [
+        "Terror"
+      ],
+      "genres": [
+        "Ciencia ficcion",
+        "Suspenso"
+      ],
+      "sources": [
+        {
+          "provider": "drive.google.com",
+          "url": "https://drive.google.com/file/d/1UoE-J4uXrB4Ml12S3O0t90rJ3_MKbT2t/view",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-28a99221e1efc33d",
+      "type": "pelicula",
+      "title": "Amos del Universo",
+      "alt_title": "Masters of the Universe",
+      "year": 2026,
+      "rating": 7.1,
+      "description": "El príncipe Adam regresa a Eternia después de quince años de separación y descubre que su planeta está bajo el dominio de Skeletor. Junto a Teela y Man-At-Arms deberá aceptar su destino y convertirse en He-Man para salvar su mundo.",
+      "status": "disponible",
+      "poster": "images/asset-172fff74684221b5a3396de9af4e139be1c951749ee31abc641fac3e39f73c7b.png",
+      "backdrop": null,
+      "categories": [
+        "Fantasia"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "ww1.123flimsfree.com",
+          "url": "https://ww1.123flmsfree.com/es/detail/movie/R9iiXdiSknoYlwp95P1rn-Masters-of-the-Universe",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-69070556cefe1b25",
+      "type": "pelicula",
+      "title": "Moana 2",
+      "alt_title": "Moana 2",
+      "year": 2026,
+      "rating": 8,
+      "description": "Tres años después de su primera aventura, Moana recibe una inesperada llamada de sus ancestros que la impulsa a emprender un peligroso viaje por los mares de Oceanía. Acompañada por Maui y una nueva tripulación de navegantes, deberá explorar aguas misteriosas y enfrentar antiguos peligros",
+      "status": "disponible",
+      "poster": "images/asset-080157da73d718ca062a1f6a911219f2adcf2febe9e0c7f513643ec157d707f1.webp",
+      "backdrop": null,
+      "categories": [
+        "Animacion"
+      ],
+      "genres": [],
+      "sources": [
+        {
+          "provider": "peliculaplay.com",
+          "url": "https://peliculaplay.com/es/detail/movie/09fifqmpkxKZfUNw88kGg-Moana-2",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-f5ae7281bc3e0655",
+      "type": "pelicula",
+      "title": "SuperGirl",
+      "alt_title": "SuperChica",
+      "year": 2026,
+      "rating": 7.8,
+      "description": "Kara Zor-El, conocida como Supergirl, emprende un viaje interestelar de venganza y justicia después de que un enemigo despiadado afecta profundamente su vida. Durante su aventura tendrá que unir fuerzas con una compañera inesperada y enfrentarse a peligros que pondrán a prueba sus poderes y su carácter.",
+      "status": "disponible",
+      "poster": "images/asset-989d68f9cf297ee63e44c7a2d0f2dae45c22a5ade832912999eedd7ea5d0cc25.jpg",
+      "backdrop": null,
+      "categories": [
+        "SuperHeroes"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "ver.123pelicula.com",
+          "url": "https://ver.123pelicula.com/es/detail/movie/EZLC1KgqiOOZuezJgXlHd-Supergirl-Woman-of-Tomorrow",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-109fc8efbca09c60",
+      "type": "pelicula",
+      "title": "GOAT",
+      "alt_title": "GOAT: La cabra que cambio el juego",
+      "year": 2026,
+      "rating": 7.8,
+      "description": "Will es una pequeña cabra con grandes sueños de convertirse en deportista profesional. Su oportunidad llega cuando consigue entrar en un equipo profesional de roarball, un deporte de contacto extremo parecido al baloncesto, dominado por animales mucho más grandes y fuertes que él.",
+      "status": "disponible",
+      "poster": "images/asset-95d8d000a6defeb622838e125427ef8badff32ea6e9a0ac6bdff8d942cb896da.jpg",
+      "backdrop": null,
+      "categories": [
+        "Animacion"
+      ],
+      "genres": [
+        "Comedia",
+        "Deporte"
+      ],
+      "sources": [
+        {
+          "provider": "latino.com",
+          "url": "https://latino.solo-latino.com/es/detail/movie/817NVcxvDX0DnyFqhBVId-GOAT",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-b8dd8b9bd19715de",
+      "type": "serie_animada",
+      "title": "Los Jóvenes Titanes",
+      "alt_title": "Jovenes Titanes: La Serie",
+      "year": 2003,
+      "rating": 7.8,
+      "description": "Un grupo de jóvenes superhéroes formado por Robin, Cyborg, Raven, Starfire y Chico Bestia vive en la Torre de los Titanes, desde donde protege Jump City de peligrosos villanos, amenazas sobrenaturales e invasiones alienígenas.",
+      "status": "disponible",
+      "poster": "images/asset-d47166bba5e5dcea3f1e0d85806b59ec8bcd0e67ab3611655ce8d02c1bef8a63.jpg",
+      "backdrop": null,
+      "categories": [
+        "SuperHeroes"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "peliculaplay.com",
+          "url": "https://peliculaplay.com/es/detail/drama/TCXwifyt0OL4NrHZ5GxhK-Teen-Titans-Season-1/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-d7abd668a1e79fbb",
+      "type": "serie_animada",
+      "title": "Liga de la Justicia Ilimitada",
+      "alt_title": "Liga de la Justicia Ilimitada: La Serie",
+      "year": 2003,
+      "rating": 8.1,
+      "description": "Tras enfrentarse a una invasión alienígena, los miembros originales de la Liga de la Justicia deciden ampliar sus filas e incorporar a numerosos superhéroes del universo DC. Superman, Batman, Wonder Woman, Flash y Linterna Verde lideran un equipo mucho más grande para proteger al planeta de amenazas.",
+      "status": "disponible",
+      "poster": "images/asset-4cdb5874a4371530cc8d3bd51f2a7a8d16b2cefbf97a93bc5d57ecfc8db56d5f.jpg",
+      "backdrop": null,
+      "categories": [
+        "SuperHeroes"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "video.playspelis.com",
+          "url": "https://video.playspelis.com/es/detail/drama/O7CVyRYzYeGUW9UvqmQDU-Justice-League-Unlimited-Season-1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-97e3cb34f60b40ca",
+      "type": "serie_animada",
+      "title": "Comando de Criaturas",
+      "alt_title": "Creature Commandos",
+      "year": 2024,
+      "rating": 8.1,
+      "description": "Amanda Waller reúne un equipo secreto formado por monstruos y criminales encarcelados para realizar misiones militares demasiado peligrosas para los seres humanos. Liderados por el general Rick Flag Sr., sus integrantes deberán viajar al país de Pokolistan para proteger a una princesa de amenazas sobrenaturales y enemigos poderosos.",
+      "status": "disponible",
+      "poster": "images/asset-3a2f7ecadfc151aaed92874df01c7a204d3a4ddc31630b755869c5224adb4cac.webp",
+      "backdrop": null,
+      "categories": [
+        "SuperHeroes"
+      ],
+      "genres": [
+        "Accion",
+        "Ciencia ficcion"
+      ],
+      "sources": [
+        {
+          "provider": "play.cuevana19.com",
+          "url": "https://play.cuevana19.com/es/detail/drama/MMLZacmYDsg9Y4EgSK3bX-Creature-Commandos/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-4122bcd7989f8cff",
+      "type": "serie",
+      "title": "Doom Patrol",
+      "alt_title": "Doom Patrol: La Serie",
+      "year": 2019,
+      "rating": 7.1,
+      "description": "Un grupo de personas que adquirieron habilidades extraordinarias tras sufrir accidentes traumáticos intenta encontrar su lugar en el mundo. Bajo la protección del misterioso científico Niles Caulder, conocido como El Jefe, Robotman, Negative Man, Elasti-Woman y Crazy Jane forman un equipo de inadaptados.",
+      "status": "disponible",
+      "poster": "images/asset-f8f46f561ffb498e2c2f906f6de88483776be82c081db967251667c64e0233c9.jpg",
+      "backdrop": null,
+      "categories": [
+        "SuperHeroes"
+      ],
+      "genres": [
+        "Accion",
+        "Ciencia ficcion"
+      ],
+      "sources": [
+        {
+          "provider": "flixlat.com",
+          "url": "https://flixlat.com/es/detail/drama/MTmsPViaqQHDm0qCskvmr-Doom-Patrol-Season-1/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-869b87b9b33bfd28",
+      "type": "serie_animada",
+      "title": "Primal",
+      "alt_title": "Primal: La Serie",
+      "year": 2019,
+      "rating": 9.1,
+      "description": "En un mundo prehistórico brutal donde conviven dinosaurios y criaturas salvajes, un hombre de las cavernas llamado Spear pierde a su familia y conoce a Fang, una tiranosaurio que también ha sufrido una tragedia. Unidos por el dolor y la necesidad de sobrevivir.",
+      "status": "disponible",
+      "poster": "images/asset-c916d86c000da8f26df6b7eb19fbb6f6b76679df01abadaf76864f8d4a4de646.webp",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "www3.dramasfree.com",
+          "url": "https://www3.dramasfree.com/es/detail/drama/zXwvMN0Itd8HureaDiJgP-Primal-Season-1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-fa07ceef47d68b3d",
+      "type": "pelicula",
+      "title": "Los 4 Fantásticos: Primeros pasos",
+      "alt_title": "Los 4 Fantásticos: Primeros pasos",
+      "year": 2025,
+      "rating": 6.1,
+      "description": "En un mundo retrofuturista inspirado en la década de 1960, Reed Richards, Sue Storm, Johnny Storm y Ben Grimm forman los Cuatro Fantásticos, una familia de superhéroes que deberá enfrentarse a su mayor desafío: proteger la Tierra de Galactus.",
+      "status": "disponible",
+      "poster": "images/asset-b618672b6d133c27d82451050e1b7fdd50d1d8c2aba6b188c4f0a3c29b09f60f.webp",
+      "backdrop": null,
+      "categories": [
+        "SuperHeroes"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "video.playspelis.com",
+          "url": "https://video.playspelis.com/es/detail/movie/KRWRvrFKmRbgrShjm4xTl-The-Fantastic-Four-First-Steps",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-22a8d2567d68337b",
+      "type": "serie_animada",
+      "title": "Tortugas Ninja",
+      "alt_title": "Teenage Mutant Ninja Turtles",
+      "year": 2012,
+      "rating": 7.5,
+      "description": "Cuatro tortugas mutantes adolescentes —Leonardo, Raphael, Donatello y Michelangelo— viven en las alcantarillas de Nueva York bajo el entrenamiento de su maestro Splinter.",
+      "status": "disponible",
+      "poster": "images/asset-9a92c89c8b54d36ba94305e1b80704cf73d330d567e7d66ed484c6d1b0c3e6a9.webp",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "flixlat.com",
+          "url": "https://flixlat.com/es/detail/drama/KUTdmqZPuMayRxpYkhZ7G-Teenage-Mutant-Ninja-Turtles-Season-1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-04bbea66b3df8113",
+      "type": "pelicula",
+      "title": "Deadpool y Wolverine",
+      "alt_title": "Deadpool and Wolverine",
+      "year": 2024,
+      "rating": 6.5,
+      "description": "Wade Wilson intenta llevar una vida normal después de abandonar su identidad como Deadpool. Sin embargo, su tranquilidad termina cuando la Autoridad de Variación Temporal (AVT) lo recluta para una misión que amenaza la existencia de su universo.",
+      "status": "disponible",
+      "poster": "images/asset-69437c316cb36de8af3059f0d29780c29bb50d61bffdbaecf604b977953b62b6.webp",
+      "backdrop": null,
+      "categories": [
+        "SuperHeroes"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "peliculaplay.com",
+          "url": "https://peliculaplay.com/es/detail/movie/YiF217RSbwUTIAaJUq8u3-Deadpool--Wolverine",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-03b1bf0f8cc1ba04",
+      "type": "pelicula",
+      "title": "Amor y monstruos",
+      "alt_title": "Amor y monstruos",
+      "year": 2020,
+      "rating": 7.5,
+      "description": "Siete años después de un apocalipsis provocado por la aparición de monstruos gigantes, la humanidad sobrevive refugiada en colonias subterráneas.",
+      "status": "disponible",
+      "poster": "images/asset-5414a166ece5e6ce4fdb38e6eaa662c316846158c9ac19499cddcbe2bc0871cf.webp",
+      "backdrop": null,
+      "categories": [
+        "Ciencia ficcion"
+      ],
+      "genres": [
+        "Aventura",
+        "Comedia"
+      ],
+      "sources": [
+        {
+          "provider": "peliculaplay.com",
+          "url": "https://peliculaplay.com/es/detail/movie/AvKsfdHjzn5KBj25IeTUn-Love-and-Monsters",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-5f98cf3935421934",
+      "type": "anime",
+      "title": "Kaiju No. 8",
+      "alt_title": "Kaiju No. 8: Anime",
+      "year": 2024,
+      "rating": 7.5,
+      "description": "En un mundo constantemente amenazado por monstruos gigantes conocidos como Kaiju, Kafka Hibino, un hombre de 32 años, trabaja limpiando los restos de estas criaturas después de los enfrentamientos.",
+      "status": "disponible",
+      "poster": "images/asset-8ceb24d404301f9450ce600c85e942490a76d2d2c24d9507bd1f157769d5e756.jpg",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Aventura",
+        "Ciencia ficcion"
+      ],
+      "sources": [
+        {
+          "provider": "latino.com",
+          "url": "https://latino.solo-latino.com/es/detail/drama/1q5RSgUPe1qs4nf3o4min-Kaiju-No-8/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-cdc2f53cd26f83e8",
+      "type": "pelicula",
+      "title": "Ray Gunn",
+      "alt_title": "Ray Gunn: Movie",
+      "year": 2024,
+      "rating": 7.5,
+      "description": "En una gigantesca metrópolis futurista llamada Metropia, donde humanos y extraterrestres conviven en un mundo inspirado en la estética de los años treinta, Raymond Gunn es un detective privado que intenta sobrevivir en una época donde la tecnología está reemplazando su profesión.",
+      "status": "disponible",
+      "poster": "images/asset-1b20bf251e6f8a9e8fbb587e5de309147e4b43efc9a82db15ce9075feb5234c6.webp",
+      "backdrop": null,
+      "categories": [
+        "Animacion"
+      ],
+      "genres": [
+        "Accion",
+        "Misterio"
+      ],
+      "sources": [
+        {
+          "provider": "ver.123pelicula.com",
+          "url": "https://ver.123pelicula.com/es/detail/movie/fP5Gf2H1R3UBwGbu1t7o0-Ray-Gunn",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-6e701643e5befaae",
+      "type": "pelicula",
+      "title": "Wildwood",
+      "alt_title": "Tierra Salvaje",
+      "year": 2025,
+      "rating": 9.5,
+      "description": "Prue McKeel es una joven que emprende una peligrosa aventura cuando su hermano pequeño es secuestrado por una bandada de cuervos y llevado a un misterioso bosque encantado llamado Wildwood.",
+      "status": "disponible",
+      "poster": "images/asset-1d4d286158404bc42585623bec7c44d9b9104c4406400e18f3d50cfcf09ae05c.webp",
+      "backdrop": null,
+      "categories": [
+        "Animacion"
+      ],
+      "genres": [
+        "Aventura",
+        "Fantasía"
+      ],
+      "sources": [
+        {
+          "provider": "drive.google.com",
+          "url": "https://drive.google.com/file/d/1Y8X13SCl6ejYfoZ7Fii9l2phrDcxj1c8/view",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-34cc0028bbc1342f",
+      "type": "pelicula",
+      "title": "Yo Soy Rocky",
+      "alt_title": "I am Rocky",
+      "year": 2026,
+      "rating": 7.8,
+      "description": "La película cuenta la inspiradora historia de Sylvester Stallone antes de convertirse en una estrella de Hollywood.",
+      "status": "disponible",
+      "poster": "images/asset-c8ad114d75d8b43dc4e7c04553e550f2d4309cfed10d60f116c823371b4a1090.jpg",
+      "backdrop": null,
+      "categories": [
+        "Drama"
+      ],
+      "genres": [
+        "Deporte"
+      ],
+      "sources": [
+        {
+          "provider": "drive.google.com",
+          "url": "https://drive.google.com/file/d/10swEv-UhTzS_P0CNEYPZVILZSVqC1HBc/view",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-a1d97f5b4e8f8117",
+      "type": "pelicula",
+      "title": "Hope: El primer impacto",
+      "alt_title": "Hope: El primer impacto",
+      "year": 2026,
+      "rating": 7.8,
+      "description": "En el remoto pueblo portuario de Hope Harbor, la policía comienza a investigar la aparición de una misteriosa criatura que está causando estragos en la región.",
+      "status": "disponible",
+      "poster": "images/asset-f049c47c8e82de3d7d14a2fddafbeff473113da76163335a5bc2386f17f078bf.webp",
+      "backdrop": null,
+      "categories": [
+        "Ciencia ficcion"
+      ],
+      "genres": [
+        "Suspenso",
+        "Terror"
+      ],
+      "sources": [
+        {
+          "provider": "drive.google.com",
+          "url": "https://drive.google.com/file/d/1JOHzaVxlJK_Bw1YUxIC6SVvc2aC98wYF/view",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-4a00024d1b0fd361",
+      "type": "pelicula",
+      "title": "Witch Hat Atelier (2026)",
+      "alt_title": "Witch Hat Atelier",
+      "year": 2026,
+      "rating": 7.8,
+      "description": "Coco es una niña que sueña con convertirse en bruja, aunque nació sin poderes mágicos. Un día conoce a Qifrey, un misterioso mago, y descubre el secreto de cómo funciona realmente la magia.",
+      "status": "disponible",
+      "poster": "images/asset-e4f5de1ad68f13d91671e6edbc053cb1c922dc9fe421fa4e182de07d932c7a92.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Aventura",
+        "Fantasía"
+      ],
+      "sources": [
+        {
+          "provider": "play.cuevana19.com",
+          "url": "https://play.cuevana19.com/es/detail/drama/FLoHwNyjTyzFxCAUrdeO6-Witch-Hat-Atelier/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-3dcbd942339c962c",
+      "type": "pelicula",
+      "title": "Godzilla Minus Zero",
+      "alt_title": "Godzilla Minus Zero (2026)",
+      "year": 2026,
+      "rating": 7.7,
+      "description": "La historia continúa dos años después de los acontecimientos de Godzilla Minus One, en el Japón de 1949. Mientras el país intenta recuperarse de la guerra y de la devastación causada por Godzilla.",
+      "status": "disponible",
+      "poster": "images/asset-81ef7804022024ad62f66c5c440c913ece2ab626cd9d704dc21a656eab150152.webp",
+      "backdrop": null,
+      "categories": [
+        "Ciencia ficcion"
+      ],
+      "genres": [
+        "Accion",
+        "Terror"
+      ],
+      "sources": [
+        {
+          "provider": "drive.google.com",
+          "url": "https://drive.google.com/file/d/1MtMJLV37FgRwYpaP1oQYjsUV_ABa0M0m/view",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-5b0a571b7100cacd",
+      "type": "serie_animada",
+      "title": "Sonic X",
+      "alt_title": "Sonic X",
+      "year": 2003,
+      "rating": 7.7,
+      "description": "Sonic y sus amigos son transportados accidentalmente desde su mundo al planeta Tierra durante un enfrentamiento con el Dr. Eggman. Allí conocen a Chris Thorndyke, un niño que los ayuda a adaptarse al mundo humano.",
+      "status": "disponible",
+      "poster": "images/asset-b1c3f2e63a7668ee4b8cfbb486d37559b2dee0aa24724d0e3c310af809cf59b8.webp",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "ww1.123filmsfree.com",
+          "url": "https://ww1.123flmsfree.com/es/detail/drama/FH7Sl4s3PkNsnzeq9a0T3-Sonic-X-Season-1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-d538ba09682916df",
+      "type": "serie",
+      "title": "Knuckles",
+      "alt_title": "Knuckles: La Serie",
+      "year": 2024,
+      "rating": 7.7,
+      "description": "Después de los acontecimientos de Sonic 2, Knuckles comienza una nueva aventura en la Tierra. Decide entrenar a Wade Whipple para convertirlo en un verdadero guerrero equidna.",
+      "status": "disponible",
+      "poster": "images/asset-87e3bd39fe9d7433b1b0c25dbfa0177a64fa7ab4cf249cba76ca4d895fb444de.webp",
+      "backdrop": null,
+      "categories": [
+        "Ciencia ficcion"
+      ],
+      "genres": [
+        "Fantasía"
+      ],
+      "sources": [
+        {
+          "provider": "flixlat.com",
+          "url": "https://flixlat.com/es/detail/drama/4nnTnFIGKEtwUfCr8QHn8-Knuckles/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
           "subtitles": [
             "Español"
           ]
