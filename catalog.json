@@ -3,7 +3,7 @@
   "title": "DroidDesk Media Verde",
   "notice": "Vista previa local del catálogo DroidDesk Media Verde.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-23T14:32:55.240Z",
+  "generatedAt": "2026-12-23T14:38:52.269Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -2786,37 +2786,6 @@
       ]
     },
     {
-      "id": "media-4a00024d1b0fd361",
-      "type": "pelicula",
-      "title": "Witch Hat Atelier (2026)",
-      "alt_title": "Witch Hat Atelier",
-      "year": 2026,
-      "rating": 7.8,
-      "description": "Coco es una niña que sueña con convertirse en bruja, aunque nació sin poderes mágicos. Un día conoce a Qifrey, un misterioso mago, y descubre el secreto de cómo funciona realmente la magia.",
-      "status": "disponible",
-      "poster": "images/asset-e4f5de1ad68f13d91671e6edbc053cb1c922dc9fe421fa4e182de07d932c7a92.webp",
-      "backdrop": null,
-      "categories": [
-        "Anime"
-      ],
-      "genres": [
-        "Aventura",
-        "Fantasía"
-      ],
-      "sources": [
-        {
-          "provider": "play.cuevana19.com",
-          "url": "https://play.cuevana19.com/es/detail/drama/FLoHwNyjTyzFxCAUrdeO6-Witch-Hat-Atelier/1",
-          "language": "Español Latino",
-          "audioVariant": "Doblaje Oficial",
-          "quality": "720p HD",
-          "subtitles": [
-            "Español"
-          ]
-        }
-      ]
-    },
-    {
       "id": "media-3dcbd942339c962c",
       "type": "pelicula",
       "title": "Godzilla Minus Zero",
@@ -2899,6 +2868,37 @@
         {
           "provider": "flixlat.com",
           "url": "https://flixlat.com/es/detail/drama/4nnTnFIGKEtwUfCr8QHn8-Knuckles/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-2508a73d08ce281b",
+      "type": "anime",
+      "title": "Witch Hat Atelier",
+      "alt_title": "Witch Hat Atelier (2026)",
+      "year": 2026,
+      "rating": 7.9,
+      "description": "Coco es una niña que sueña con convertirse en bruja, aunque cree que la magia es un don exclusivo de quienes nacen con poderes mágicos. Todo cambia cuando conoce a Qifrey, un misterioso mago que le revela el verdadero secreto de la magia.",
+      "status": "disponible",
+      "poster": "images/asset-e4f5de1ad68f13d91671e6edbc053cb1c922dc9fe421fa4e182de07d932c7a92.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Aventura",
+        "Fantasía"
+      ],
+      "sources": [
+        {
+          "provider": "playcuevana19.com",
+          "url": "https://play.cuevana19.com/es/detail/drama/FLoHwNyjTyzFxCAUrdeO6-Witch-Hat-Atelier/1",
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "720p HD",
