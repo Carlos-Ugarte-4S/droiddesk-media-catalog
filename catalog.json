@@ -3,7 +3,7 @@
   "title": "DroidDesk Media Verde",
   "notice": "Vista previa local del catálogo DroidDesk Media Verde.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-24T12:29:24.876Z",
+  "generatedAt": "2026-12-24T19:10:27.508Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -2841,6 +2841,347 @@
         {
           "provider": "playcuevana19.com",
           "url": "https://play.cuevana19.com/es/detail/drama/FLoHwNyjTyzFxCAUrdeO6-Witch-Hat-Atelier/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-0698a9383e2570ca",
+      "type": "pelicula",
+      "title": "Lascars",
+      "alt_title": "Lascars (2009)",
+      "year": 2009,
+      "rating": 5.8,
+      "description": "Tony y José son dos amigos del barrio que sueñan con pasar sus vacaciones en el Caribe. Sin embargo, un problema con sus boletos arruina sus planes. De regreso a casa, Tony intenta conseguir dinero mediante negocios peligrosos, mientras José consigue trabajo en una lujosa mansión y se enamora de Clémence.",
+      "status": "disponible",
+      "poster": "images/asset-613747401cbdef02abf647eba7ad8ab913d8b8e26881abf0e36381f2e6895ced.jpg",
+      "backdrop": null,
+      "categories": [
+        "Animacion"
+      ],
+      "genres": [
+        "Accion",
+        "Comedia"
+      ],
+      "sources": [
+        {
+          "provider": "drive.google.com",
+          "url": "https://drive.google.com/file/d/1YgW-GmZ3_9fTDEM3caVpCZyzeeXpMfxj/view?usp=drive_link",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-ae598c81ec9d5667",
+      "type": "pelicula",
+      "title": "Karate Kid: Leyendas",
+      "alt_title": "Karate Kid: Leyendas (2025)",
+      "year": 2025,
+      "rating": 6.7,
+      "description": "Li Fong, un joven prodigio del kung-fu, se muda a Nueva York y debe enfrentarse a un campeón local de karate. Con la ayuda del Sr. Han y Daniel LaRusso, aprenderá a combinar diferentes estilos de artes marciales",
+      "status": "disponible",
+      "poster": "images/asset-772c951811cded897a4b38f82d56867483562764ddf9eea1c3f27d2fce6d8b74.jpg",
+      "backdrop": null,
+      "categories": [
+        "Drama"
+      ],
+      "genres": [
+        "Accion",
+        "Deporte"
+      ],
+      "sources": [
+        {
+          "provider": "flixlat.com",
+          "url": "https://flixlat.com/es/detail/movie/PMbfDyT4KKyTYcqQS05eR-Karate-Kid-Legends",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-c23f143ca16cf98a",
+      "type": "anime",
+      "title": "Zom 100: Cien cosas que quiero hacer antes de convertirme en zombi",
+      "alt_title": "Zom 100: Cien cosas que quiero hacer antes de convertirme en zombi",
+      "year": 2023,
+      "rating": 7.1,
+      "description": "Akira Tendo es un joven empleado que vive atrapado en un trabajo agotador y abusivo. Su vida cambia por completo cuando un apocalipsis zombi invade Japón. En lugar de desesperarse, descubre que ya no tiene que trabajar y decide crear una lista de 100 cosas que quiere hacer antes de convertirse en zombi",
+      "status": "disponible",
+      "poster": "images/asset-2c74b1f2a04598c1f3c5640732c6dfb789278df243613e7f48962cce46ac39f1.jpg",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Comedia"
+      ],
+      "sources": [
+        {
+          "provider": "peliculaplay.com",
+          "url": "https://peliculaplay.com/es/detail/drama/l38cOn9NdXMyQWH7Wrrj4-Zom-100-Bucket-List-of-the-Dead/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-a8b85c0a3e489bbb",
+      "type": "anime",
+      "title": "Nippon Sangoku: The Three Nations of the Crimson Sun",
+      "alt_title": "Nippon Sangoku: The Three Nations of the Crimson Sun (2026)",
+      "year": 2026,
+      "rating": 9.1,
+      "description": "En un futuro devastado por guerras nucleares, desastres naturales y una mala administración, Japón colapsa y queda dividido en tres grandes naciones que luchan por el control del territorio. En medio del caos, Aoteru Misumi, un antiguo funcionario agrícola.",
+      "status": "disponible",
+      "poster": "images/asset-4f8f092e2648d80e2eef6cdda5b8d7659ac32595252eacdf096d3b2d90479de5.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Aventura",
+        "Drama"
+      ],
+      "sources": [
+        {
+          "provider": "ww1.123flimsfree.com",
+          "url": "https://ww1.123flmsfree.com/es/detail/drama/PnnDUnCPyV9WPMlBcw0Oy-Nippon-Sangoku-The-Three-Nations-of-the-Crimson-Su/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-29eecb637c69e280",
+      "type": "anime",
+      "title": "Trigun",
+      "alt_title": "Trigun (1998)",
+      "year": 1998,
+      "rating": 8.1,
+      "description": "En un planeta desértico llamado Gunsmoke, Vash la Estampida es un pistolero con una recompensa millonaria por su cabeza debido a la destrucción que supuestamente provoca a su paso. A pesar de su temible reputación.",
+      "status": "disponible",
+      "poster": "images/asset-c5e56bbd0122b38594b24e926b612358f74e9f11e3c76c3195843d28872fd5e8.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Aventura",
+        "Drama"
+      ],
+      "sources": [
+        {
+          "provider": "ww20.321moviesfree.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/drama/Dz8qP3HICpwi4OHUdqqBp-Trigun/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-2c5e7016dff564f7",
+      "type": "serie_animada",
+      "title": "El Espectacular Spider-man",
+      "alt_title": "The Spectacular Spider-Man (2008)",
+      "year": 2008,
+      "rating": 8.5,
+      "description": "Peter Parker es un adolescente que intenta equilibrar su vida escolar, sus amistades y sus responsabilidades como Spider-Man. Mientras combate el crimen en Nueva York, debe enfrentarse a peligrosos villanos como el Duende Verde, Doctor Octopus, Venom y el Buitre.",
+      "status": "disponible",
+      "poster": "images/asset-233618d2f03ccd7ae4caf2d4350c9f9fa6b0aecaba3a7343086d0eedce76001b.jpg",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "Aventura",
+        "Superheroes"
+      ],
+      "sources": [
+        {
+          "provider": "peliculaplay.com",
+          "url": "https://peliculaplay.com/es/detail/drama/7DkzaG93Y06vBuS7pDH2W-The-Spectacular-Spider-Man-Season-1/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-518f4add57a7ba82",
+      "type": "serie_animada",
+      "title": "Randy Cunningham: 9.º grado ninja",
+      "alt_title": "Randy Cunningham: 9.º grado ninja (2012)",
+      "year": 2012,
+      "rating": 8.5,
+      "description": "Randy Cunningham es un estudiante de noveno grado que recibe un traje ninja mágico que lo convierte en el protector secreto de su instituto, ubicado en la ciudad de Norrisville. Junto a su mejor amigo Howard, deberá enfrentarse a monstruos, villanos y amenazas sobrenaturales.",
+      "status": "disponible",
+      "poster": "images/asset-66d14c68184210cadac3e555d543c090c426beb6347e14bc85feda4d8bddc667.webp",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "ww20.321moviesfree.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/drama/NqtXZWuJvsdDntG1p1ame-Randy-Cunningham-9th-Grade-Ninja-Season-1/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-222b0362aadbbfb6",
+      "type": "pelicula",
+      "title": "Tortugas Ninja: Caos mutante",
+      "alt_title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+      "year": 2023,
+      "rating": 7.5,
+      "description": "Leonardo, Raphael, Donatello y Michelangelo son cuatro hermanos tortugas mutantes que desean ser aceptados por la sociedad humana. Con la ayuda de April O'Neil, se enfrentan a una peligrosa organización criminal y a un ejército de mutantes mientras intentan convertirse en héroes de Nueva York.",
+      "status": "disponible",
+      "poster": "images/asset-fd80b7be0349066786d3038d429a387f4f25ee6f6d1a257a506b0c122e8f4917.webp",
+      "backdrop": null,
+      "categories": [
+        "Animacion"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "es.cuevana4br.com",
+          "url": "https://es.cuevana4br.com/es/detail/movie/LxMJ3id49BfYWsU1lBgby-Teenage-Mutant-Ninja-Turtles-Mutant-Mayhem",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-ce88291ec7d451a6",
+      "type": "serie_animada",
+      "title": "El ascenso de las Tortugas Ninja",
+      "alt_title": "Rise of the Teenage Mutant Ninja Turtles",
+      "year": 2018,
+      "rating": 7.7,
+      "description": "Leonardo, Raphael, Donatello y Michelangelo son cuatro hermanos tortugas mutantes que descubren nuevos poderes místicos y secretos ocultos bajo las calles de Nueva York. Junto a April O'Neil y su maestro Splinter.",
+      "status": "disponible",
+      "poster": "images/asset-89e7991b0b8ca75d4c647c6ea93a495330779a1ecbbe35835c840632f7e4fec6.webp",
+      "backdrop": null,
+      "categories": [
+        "Animacion"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "es.cuevana4br.com",
+          "url": "https://es.cuevana4br.com/es/detail/drama/Q0GYDwkDGmMXEjnpRXoWh-Rise-of-the-Teenage-Mutant-Ninja-Turtles/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-777f9c36fa80f4be",
+      "type": "anime",
+      "title": "Hanako-kun, el fantasma del baño",
+      "alt_title": "Toilet-Bound Hanako-kun",
+      "year": 2020,
+      "rating": 7.7,
+      "description": "Nene Yashiro es una estudiante que sueña con encontrar el amor y decide invocar a Hanako-san, un famoso espíritu que supuestamente concede deseos en el baño de la escuela. Sin embargo, descubre que Hanako es en realidad un chico fantasma.",
+      "status": "disponible",
+      "poster": "images/asset-1ed93c5a564520af993a8c138f1721a76b0c83207e4c92e6f43116cb71c83b89.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Comedia",
+        "Fantasía"
+      ],
+      "sources": [
+        {
+          "provider": "latino.com",
+          "url": "https://latino.solo-latino.com/es/detail/drama/1HB0rk5ZANwcUW6Wo3RyS-Toilet-Bound-Hanako-kun",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-e6ed47139beabff0",
+      "type": "anime",
+      "title": "Solo Leveling",
+      "alt_title": "Solo Leveling 2024",
+      "year": 2024,
+      "rating": 6.7,
+      "description": "En un mundo donde aparecen misteriosos portales que conectan la Tierra con peligrosas mazmorras llenas de monstruos, algunos humanos obtienen poderes especiales y se convierten en cazadores. Sung Jinwoo es considerado el cazador más débil de rango E.",
+      "status": "disponible",
+      "poster": "images/asset-879aab6de984c72fd8881ef2a2943c1a7f0803fe091fe9378c597c03208bc033.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "latino.com",
+          "url": "https://latino.solo-latino.com/es/detail/drama/7JUAhDRqVPu4tHaTeglTV-Solo-Leveling/1",
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "720p HD",
