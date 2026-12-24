@@ -3,7 +3,7 @@
   "title": "DroidDesk Media Verde",
   "notice": "Vista previa local del catálogo DroidDesk Media Verde.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-24T19:23:30.274Z",
+  "generatedAt": "2026-12-24T21:21:51.059Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -274,6 +274,16 @@
           "quality": "720p HD",
           "subtitles": [
             "Español"
+          ]
+        },
+        {
+          "provider": "drive.google.com",
+          "url": "https://drive.google.com/file/d/17SdQBs2LTlAvN8FbQjI_iqoTwkzbmF8E/view?usp=sharing",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p",
+          "subtitles": [
+            "Sin Subtitulos"
           ]
         }
       ]
@@ -3216,6 +3226,37 @@
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-5e9cf55ee9d04887",
+      "type": "anime",
+      "title": "Kaguya-sama: Love Is War – El primer beso nunca termina",
+      "alt_title": "Kaguya-sama: Love Is War – The First Kiss That Never Ends",
+      "year": 2023,
+      "rating": 7.8,
+      "description": "Después de su primer beso durante el festival cultural, Kaguya y Miyuki deben afrontar una Navidad especial. Aunque ambos sienten algo profundo, todavía tienen dificultades para expresar sus verdaderos sentimientos y definir su relación.",
+      "status": "disponible",
+      "poster": "images/asset-880c4ddbc7ffc7796664ac7091c36c9a450281f9796c90f68215d00629678e05.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "sources": [
+        {
+          "provider": "drive.google.com",
+          "url": "https://drive.google.com/drive/folders/181D5SdQldYHAvytxPM2_NG3DyiS_TckS?usp=sharing",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
           "subtitles": [
             "Español"
           ]
