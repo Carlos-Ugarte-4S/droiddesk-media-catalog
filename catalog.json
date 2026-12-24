@@ -3,7 +3,7 @@
   "title": "DroidDesk Media Verde",
   "notice": "Vista previa local del catálogo DroidDesk Media Verde.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-23T14:42:04.961Z",
+  "generatedAt": "2026-12-24T12:29:24.876Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -362,36 +362,6 @@
         {
           "provider": "video.playspelis.com",
           "url": "https://video.playspelis.com/es/detail/drama/MNxoJpARCrPHvVPu1ljH1-The-Simpsons-Season-1",
-          "language": "Español Latino",
-          "audioVariant": "Doblaje Oficial",
-          "quality": "720p HD",
-          "subtitles": [
-            "Español"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "media-1b5d511458711b01",
-      "type": "pelicula",
-      "title": "Godzilla: Minus Zero",
-      "alt_title": "Godzilla: Minus Zero La Pelicula",
-      "year": 2026,
-      "rating": 7.8,
-      "description": "Godzilla Minus Zero es una película Kaijū japonesa escrita, dirigida y con efectos visuales de Takashi Yamazaki. Secuela de Godzilla Minus One (2023), es la 39.ª película de la franquicia Godzilla, la 34.ª película de Toho y la sexta entrega de la era Reiwa de la franquicia.",
-      "status": "disponible",
-      "poster": "images/asset-502e4f2f8b162df8e5500a7467c76bf3ba343c74d18705e641cbb6bffcb6b83a.webp",
-      "backdrop": null,
-      "categories": [
-        "Películas"
-      ],
-      "genres": [
-        "Acción"
-      ],
-      "sources": [
-        {
-          "provider": "PlaysPelis",
-          "url": "https://video.playspelis.com/es/detail/movie/IzOuJ328G1dJeG8JPBIzv-Godzilla-Minus-Zero",
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "720p HD",
