@@ -3,7 +3,7 @@
   "title": "DroidDesk Media Verde",
   "notice": "Vista previa local del catálogo DroidDesk Media Verde.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-24T19:13:48.363Z",
+  "generatedAt": "2026-12-24T19:23:30.274Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -3182,6 +3182,37 @@
         {
           "provider": "latino.com",
           "url": "https://latino.solo-latino.com/es/detail/drama/7JUAhDRqVPu4tHaTeglTV-Solo-Leveling/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-ad169d98d308ad31",
+      "type": "serie_animada",
+      "title": "Sangre de Zeus",
+      "alt_title": "Blood of Zeus",
+      "year": 2026,
+      "rating": 8,
+      "description": "En la antigua Grecia, Herón es un joven que descubre que es hijo de Zeus y que posee un destino extraordinario. Mientras los dioses del Olimpo se enfrentan por el poder, una peligrosa amenaza demoníaca pone en riesgo a la humanidad.",
+      "status": "disponible",
+      "poster": "images/asset-92d9d4b1585353c17727e222f7fe09cd7a9c5594e6307e7ecdc1cee67a20fef5.jpg",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "ww1.123filmsfree.com",
+          "url": "https://ww1.123flmsfree.com/es/detail/drama/MP55udLF9rO7uAAy7OvqF-Blood-of-Zeus-Season-1",
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "720p HD",
