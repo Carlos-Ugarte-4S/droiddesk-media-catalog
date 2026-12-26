@@ -3,7 +3,7 @@
   "title": "DroidDesk Media Verde",
   "notice": "Vista previa local del catálogo DroidDesk Media Verde.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-24T21:21:51.059Z",
+  "generatedAt": "2026-12-26T19:32:50.376Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -3254,6 +3254,37 @@
         {
           "provider": "drive.google.com",
           "url": "https://drive.google.com/drive/folders/181D5SdQldYHAvytxPM2_NG3DyiS_TckS?usp=sharing",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-451cc9836e673f84",
+      "type": "serie_animada",
+      "title": "DC Super Hero Girls",
+      "alt_title": "DC Super Hero Girls: La Serie",
+      "year": 2019,
+      "rating": 7.8,
+      "description": "Seis adolescentes con superpoderes estudian en la escuela secundaria de Metrópolis mientras intentan equilibrar su vida escolar con sus responsabilidades como superheroínas. Wonder Woman, Supergirl, Batgirl, Zatanna, Bumblebee y Green Lantern",
+      "status": "disponible",
+      "poster": "images/asset-dd04d3aa72fe8fe80bb967aefc0aa5a3e11ee0ebfd4d1cc82fea52d3e38bdba1.webp",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "Aventura",
+        "Superheroes"
+      ],
+      "sources": [
+        {
+          "provider": "drive.google.com",
+          "url": "https://drive.google.com/drive/folders/1OhgyQ6sSpI9KBgBfXWpVTOHvu5JSPQfP?usp=sharing",
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "1080p FHD",
