@@ -3,7 +3,7 @@
   "title": "DroidDesk Media Verde",
   "notice": "Vista previa local del catálogo DroidDesk Media Verde.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-26T19:32:50.376Z",
+  "generatedAt": "2026-12-28T15:58:23.342Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -2642,6 +2642,16 @@
           "subtitles": [
             "Español"
           ]
+        },
+        {
+          "provider": "drive.google.com",
+          "url": "https://drive.google.com/file/d/1NnINpSlMfgeO-t0lISvyUNn3Pjo57gcO/view?usp=drive_link",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Original",
+          "quality": "1080p",
+          "subtitles": [
+            "Español"
+          ]
         }
       ]
     },
@@ -3288,6 +3298,67 @@
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-d249475ffa7967bc",
+      "type": "pelicula",
+      "title": "Ga'Hoole: La leyenda de los guardianes",
+      "alt_title": "Ga'Hoole: La leyenda de los guardianes",
+      "year": 2010,
+      "rating": 8.9,
+      "description": "Soren es un joven búho que sueña con convertirse en uno de los legendarios Guardianes de Ga'Hoole. Cuando él y su hermano Kludd caen en manos de los Puros, un grupo de búhos que pretende dominar a los demás, Soren consigue escapar junto a nuevos amigos.",
+      "status": "disponible",
+      "poster": "images/asset-117d6af81f4a1b0e335b49fa3eaaeb750b188b672ca226cc8abc256391d5a25c.webp",
+      "backdrop": null,
+      "categories": [
+        "Animacion"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "drive.google.com",
+          "url": "https://drive.google.com/file/d/1xX0oSgXZMZQFVVrKxG2pryediLRXp6po/view?usp=sharing",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "1080p FHD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-2864322c20b0f71b",
+      "type": "pelicula",
+      "title": "DC Super Hero Girls: La Pelicula",
+      "alt_title": "DC Super Hero Girls: La Pelicula",
+      "year": 2019,
+      "rating": 8,
+      "description": "En Metrópolis, seis jóvenes superheroínas intentan equilibrar su vida escolar, las amistades y sus responsabilidades como defensoras de la ciudad. Wonder Woman, Supergirl, Batgirl, Bumblebee, Zatanna y Green Lantern unen sus fuerzas para combatir a peligrosos villanos.",
+      "status": "disponible",
+      "poster": "images/asset-343e3a09d7cccfe58aba5f7b54d325ff4cb947ffb53788d66a8d012cd8067d81.webp",
+      "backdrop": null,
+      "categories": [
+        "Animacion"
+      ],
+      "genres": [
+        "Superheroes"
+      ],
+      "sources": [
+        {
+          "provider": "drive.google.com",
+          "url": "https://drive.google.com/file/d/1pn0ux4hgP9VDpltbtJIlMSLQz8-UH0kA/view?usp=drive_link",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
           "subtitles": [
             "Español"
           ]
