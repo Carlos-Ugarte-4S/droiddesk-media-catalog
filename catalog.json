@@ -3,7 +3,7 @@
   "title": "DroidDesk Media Verde",
   "notice": "Vista previa local del catálogo DroidDesk Media Verde.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-31T14:02:15.779Z",
+  "generatedAt": "2026-12-31T14:06:07.921Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -3591,7 +3591,7 @@
       "rating": 7.1,
       "description": "En un mundo donde la magia lo es todo, dos niños huérfanos llamados Asta y Yuno crecen juntos con un mismo sueño: convertirse en el Rey Mago, el mago más poderoso del Reino del Trébol.",
       "status": "disponible",
-      "poster": null,
+      "poster": "images/asset-d761916d9123111d72c3a1b1b70d4988988de84c535665b36372c73cea8ebf42.webp",
       "backdrop": null,
       "categories": [
         "Anime"
