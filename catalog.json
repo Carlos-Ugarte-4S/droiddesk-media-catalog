@@ -3,7 +3,7 @@
   "title": "DroidDesk Media Verde",
   "notice": "Vista previa local del catálogo DroidDesk Media Verde.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-28T15:58:23.342Z",
+  "generatedAt": "2026-12-31T13:37:58.212Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -3356,6 +3356,99 @@
         {
           "provider": "drive.google.com",
           "url": "https://drive.google.com/file/d/1pn0ux4hgP9VDpltbtJIlMSLQz8-UH0kA/view?usp=drive_link",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-e9604a73af8bcdfe",
+      "type": "serie_animada",
+      "title": "Justicia Joven",
+      "alt_title": "Young Justice",
+      "year": 2010,
+      "rating": 7.8,
+      "description": "La historia sigue a un grupo de jóvenes superhéroes que buscan demostrar que están preparados para convertirse en héroes por derecho propio.\nRobin, Aqualad, Kid Flash, Superboy, Miss Martian y Artemis forman un equipo secreto que trabaja bajo la supervisión de la Liga de la Justicia.",
+      "status": "disponible",
+      "poster": "images/asset-3611847191ecd6ffea024a098e58c96c84d1d03eb5139c2f778a2cb399918a42.jpg",
+      "backdrop": null,
+      "categories": [
+        "SuperHeroes"
+      ],
+      "genres": [
+        "Accion",
+        "Animacion"
+      ],
+      "sources": [
+        {
+          "provider": "peliculaplay.com",
+          "url": "https://peliculaplay.com/es/detail/drama/8zWv2KMmRzpiqXQ9YrhD2-Young-Justice-Season-1/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-d735ab2dbb6bc03e",
+      "type": "serie_animada",
+      "title": "Scooby-Doo! Misterios S.A.",
+      "alt_title": "Scooby-Doo! Mystery Incorporated",
+      "year": 2010,
+      "rating": 7.9,
+      "description": "Scooby-Doo y sus amigos Fred, Daphne, Vilma y Shaggy investigan los extraños acontecimientos que ocurren en Crystal Cove, una ciudad conocida por ser uno de los lugares con mayor actividad paranormal del mundo.",
+      "status": "disponible",
+      "poster": "images/asset-b6ec5d7be58cdc46c144ad4feacdb9334f11d4a28894f1e578bf46d8622801fe.jpg",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "Drama",
+        "Misterio"
+      ],
+      "sources": [
+        {
+          "provider": "www3.dramasfree.com",
+          "url": "https://www3.dramasfree.com/es/detail/drama/BkpNADlCoI9t80j5P5lOr-Scooby-Doo-Mystery-Incorporated-Season-1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-db7acbfb18029e59",
+      "type": "pelicula",
+      "title": "El Menu",
+      "alt_title": "The Menu",
+      "year": 2022,
+      "rating": 8,
+      "description": "Una joven pareja, Margot y Tyler, viaja a una isla privada para disfrutar de una exclusiva experiencia gastronómica en el restaurante Hawthorn, dirigido por el reconocido chef Julian Slowik. Los invitados esperan disfrutar de una cena extraordinaria, pero cada plato esconde una sorpresa inquietante.",
+      "status": "disponible",
+      "poster": "images/asset-b85a67ad7ce8fa5fc84769f04cbe144ab12401c94dd88a8943ceb1331814e246.webp",
+      "backdrop": null,
+      "categories": [
+        "Drama"
+      ],
+      "genres": [
+        "Comedia",
+        "Terror"
+      ],
+      "sources": [
+        {
+          "provider": "ww20.321moviesfree.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/movie/vF1SVn4X614oTKtMrwSxN-The-Menu",
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "720p HD",
