@@ -3,7 +3,7 @@
   "title": "DroidDesk Media Verde",
   "notice": "Vista previa local del catálogo DroidDesk Media Verde.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-31T13:46:14.013Z",
+  "generatedAt": "2026-12-31T14:02:15.779Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -3449,6 +3449,161 @@
         {
           "provider": "ww20.321moviesfree.com",
           "url": "https://ww20.321moviesfree.com/es/detail/movie/vF1SVn4X614oTKtMrwSxN-The-Menu",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-a7f05000d3597521",
+      "type": "pelicula",
+      "title": "Kubo y las dos cuerdas mágicas",
+      "alt_title": "Kubo and the Two Strings",
+      "year": 2016,
+      "rating": 7.8,
+      "description": "En el antiguo Japón, Kubo es un niño inteligente y talentoso que vive con su madre en un pequeño pueblo costero. Tiene la capacidad mágica de dar vida a figuras de origami mientras cuenta historias utilizando su instrumento musical, un shamisen.",
+      "status": "disponible",
+      "poster": "images/asset-69ced9937c47941d66b0b848d37f6354a984e05895ccd69e446c22ec86711c52.webp",
+      "backdrop": null,
+      "categories": [
+        "Animacion"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "video.playspelis.com",
+          "url": "https://video.playspelis.com/es/detail/movie/FXggirZk4awEBHno2YOVe-Kubo-and-the-Two-Strings",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-820fe5063fc48fe1",
+      "type": "pelicula",
+      "title": "Soul (Una aventura con alma)",
+      "alt_title": "Soul (Soul: Una aventura con alma)",
+      "year": 2020,
+      "rating": 7.8,
+      "description": "Joe Gardner es un profesor de música de secundaria que sueña con convertirse en un reconocido músico de jazz. Cuando finalmente consigue una oportunidad para tocar junto a una importante banda, un inesperado accidente cambia completamente su destino.",
+      "status": "disponible",
+      "poster": "images/asset-84957cee493f9825fda07aa89a2eab98acd187ac1f154b0282f09a2dfa8b6d7e.webp",
+      "backdrop": null,
+      "categories": [
+        "Animacion"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "ver.123pelicula.com",
+          "url": "https://ver.123pelicula.com/es/detail/movie/jPPicgnoob7YIzHxh7RrG-Soul",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-8f742ca9ab4c1cba",
+      "type": "pelicula",
+      "title": "Chicken Run (Pollitos en fuga)",
+      "alt_title": "Chicken Run (Pollitos en fuga)",
+      "year": 2000,
+      "rating": 7.8,
+      "description": "En una granja de Inglaterra, un grupo de gallinas vive bajo el control de los despiadados señores Tweedy. Ginger, una gallina inteligente y valiente, está decidida a escapar junto con sus compañeras para conseguir la libertad.",
+      "status": "disponible",
+      "poster": "images/asset-175381991b57c263735b720edd8e88e351ee2b04100cd96259f6369b1e55b459.jpg",
+      "backdrop": null,
+      "categories": [
+        "Animacion"
+      ],
+      "genres": [
+        "Aventura",
+        "Comedia"
+      ],
+      "sources": [
+        {
+          "provider": "peliculaplay.com",
+          "url": "https://peliculaplay.com/es/detail/movie/lERXC7GvRodeyrSdv41u9-Chicken-Run",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-38449717949098a2",
+      "type": "pelicula",
+      "title": "El Gato en el Sombrero",
+      "alt_title": "The Cat in the Hat (El gato)",
+      "year": 2003,
+      "rating": 7.1,
+      "description": "Sally y Conrad son dos hermanos que están aburridos en casa mientras su madre se encuentra trabajando. Su día cambia completamente cuando aparece un extraño y extravagante gato que lleva un sombrero de rayas rojas y blancas.",
+      "status": "disponible",
+      "poster": "images/asset-327ec4efb1af2f5b814a6a3886d167630a59b2edd1b8ec1b01084d641d17699c.webp",
+      "backdrop": null,
+      "categories": [
+        "Animacion"
+      ],
+      "genres": [
+        "Aventura",
+        "Comedia"
+      ],
+      "sources": [
+        {
+          "provider": "latino.com",
+          "url": "https://latino.solo-latino.com/es/detail/movie/dfkk0TPr8F94HhuYHuSyd-The-Cat-in-the-Hat",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-6e4f7c829e47f8a1",
+      "type": "anime",
+      "title": "Black Clover",
+      "alt_title": "Black Clover (Anime)",
+      "year": 2017,
+      "rating": 7.1,
+      "description": "En un mundo donde la magia lo es todo, dos niños huérfanos llamados Asta y Yuno crecen juntos con un mismo sueño: convertirse en el Rey Mago, el mago más poderoso del Reino del Trébol.",
+      "status": "disponible",
+      "poster": null,
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "peliculaplay.com",
+          "url": "https://peliculaplay.com/es/detail/drama/xnf7hFDVa2eGSnvENWky4-Black-Clover-Season-1/1",
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "720p HD",
