@@ -3,7 +3,7 @@
   "title": "DroidDesk Media Verde",
   "notice": "Vista previa local del catálogo DroidDesk Media Verde.",
   "featuredId": "media-2c2140ca376566dc",
-  "generatedAt": "2026-12-31T14:06:07.921Z",
+  "generatedAt": "2026-12-31T15:08:22.696Z",
   "media": [
     {
       "id": "media-2c2140ca376566dc",
@@ -3604,6 +3604,346 @@
         {
           "provider": "peliculaplay.com",
           "url": "https://peliculaplay.com/es/detail/drama/xnf7hFDVa2eGSnvENWky4-Black-Clover-Season-1/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-49022cd4e6e84727",
+      "type": "serie_animada",
+      "title": "La Leyenda de Korra",
+      "alt_title": "The Legend of Korra",
+      "year": 2012,
+      "rating": 6.8,
+      "description": "Korra es una joven de 17 años perteneciente a la Tribu Agua del Sur y la nueva reencarnación del Avatar. A diferencia de sus predecesores, posee una personalidad impulsiva, rebelde y decidida. Ya domina el agua, la tierra y el fuego, pero todavía necesita aprender el control del aire.",
+      "status": "disponible",
+      "poster": "images/asset-3ceadf05e253ec77424ab5f8cb3658942c32fca1b356ff12b1f98c8b91e8ecfe.jpg",
+      "backdrop": null,
+      "categories": [
+        "Series animadas"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "es.cuevana.4br.com",
+          "url": "https://es.cuevana4br.com/es/detail/drama/hrKBPX876Bxt4JnRNKix5-The-Legend-of-Korra-Season-1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-a130a0ab6effc971",
+      "type": "serie_animada",
+      "title": "ONE PIECE (Live Action)",
+      "alt_title": "ONE PIECE",
+      "year": 2023,
+      "rating": 6.8,
+      "description": "Monkey D. Luffy es un joven aventurero que sueña con convertirse en el Rey de los Piratas y encontrar el legendario tesoro conocido como One Piece, dejado por el antiguo Rey de los Piratas, Gol D. Roger.",
+      "status": "disponible",
+      "poster": "images/asset-268c21766d4f8af43ce4fc4a5420c1de0684b4eada4ccde165fc4a257a2e7d88.webp",
+      "backdrop": null,
+      "categories": [
+        "Series"
+      ],
+      "genres": [
+        "Aventura",
+        "Peleas"
+      ],
+      "sources": [
+        {
+          "provider": "ww20.321moviesfree.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/drama/uIoWxsY5tYiwDj2r2lIPX-One-Piece-Live-Action/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-c2f0091260066f42",
+      "type": "anime",
+      "title": "Slam Dunk",
+      "alt_title": "Slam Dunk (スラムダンク)",
+      "year": 1993,
+      "rating": 7.8,
+      "description": "Hanamichi Sakuragi es un estudiante de secundaria conocido por su temperamento impulsivo, su cabello rojo y su historial de haber sido rechazado por 50 chicas. Su vida cambia cuando conoce a Haruko Akagi, una joven apasionada por el baloncesto que despierta su interés por este deporte.",
+      "status": "disponible",
+      "poster": "images/asset-b52cd55a912dccd2d4f29f69d9bf30351b0c4fcde7ce3f198aa4216972a5a53a.jpg",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Comedia",
+        "Deporte"
+      ],
+      "sources": [
+        {
+          "provider": "ww1.123flimsfree.com",
+          "url": "https://ww1.123flmsfree.com/es/detail/drama/D83fAc7gTTdi7lNqu2LGk-Slam-Dunk/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-662414dac4441543",
+      "type": "pelicula",
+      "title": "The First Slam Dunk",
+      "alt_title": "The First Slam Dunk (2022)",
+      "year": 2022,
+      "rating": 7.8,
+      "description": "Ryota Miyagi es el base del equipo de baloncesto de la preparatoria Shohoku. Nacido y criado en Okinawa, siempre ha admirado a su hermano mayor, quien fue un talentoso jugador de baloncesto y una importante influencia en su vida.",
+      "status": "disponible",
+      "poster": "images/asset-a32554f3fd54cc34667b123d70520d72e9d4d96ce991ce105e3abfd9ea800bbe.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Comedia",
+        "Deporte"
+      ],
+      "sources": [
+        {
+          "provider": "ww1.123flimsfree.com",
+          "url": "https://ww1.123flmsfree.com/es/detail/movie/NbkuHgO6K6zeusMGspmB3-The-First-Slam-Dunk",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-b3a27ff5a6f22928",
+      "type": "anime",
+      "title": "Mashle: Magia y Musculos",
+      "alt_title": "Mashle: Magic and Muscles (2023)",
+      "year": 2023,
+      "rating": 7.8,
+      "description": "En un mundo donde todas las personas utilizan magia y su valor depende de sus habilidades mágicas, vive Mash Burnedead, un joven que nació sin poderes mágicos. Para proteger su tranquila vida junto a su padre, Mash entrena constantemente su cuerpo hasta desarrollar una fuerza física extraordinaria.",
+      "status": "disponible",
+      "poster": "images/asset-cca6766cce8ad5ee5ac21bca577538c7b010de9533d864ae30d0d386a1555a42.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Aventura"
+      ],
+      "sources": [
+        {
+          "provider": "video.playspelis.com",
+          "url": "https://video.playspelis.com/es/detail/drama/aqTlsdE1xIEvsGdkDoiGU-Mashle-Magic-and-Muscles",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-1328caf581c1a236",
+      "type": "anime",
+      "title": "El Incidente Darwin",
+      "alt_title": "The Darwin Incident (2026)",
+      "year": 2023,
+      "rating": 7.8,
+      "description": "Charlie es un humancé: un ser nacido de la combinación entre un humano y un chimpancé. Posee una inteligencia extraordinaria y capacidades físicas superiores a las de un chimpancé común. Criado por una familia humana en Misuri, Estados Unidos, Charlie comienza a asistir a la escuela a los 15 años. Allí conoce a Lucy, una estudiante inteligente y solitaria.",
+      "status": "disponible",
+      "poster": "images/asset-398a3d7790e0f3c5ee6597998d72af397b174209d479826ebc5595f5d7156466.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Accion",
+        "Drama"
+      ],
+      "sources": [
+        {
+          "provider": "flixlat.com",
+          "url": "https://flixlat.com/es/detail/drama/9kRHWA3njM6v4LInPTNs5-The-Darwin-Incident/1",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-7c30955ab618d6ce",
+      "type": "anime",
+      "title": "My Dress-Up Darling",
+      "alt_title": "My Dress-Up Darling (2022)",
+      "year": 2022,
+      "rating": 7.2,
+      "description": "Wakana Gojo es un estudiante de secundaria que sueña con convertirse en un maestro artesano de muñecas tradicionales japonesas Hina. Debido a su personalidad reservada y a sus intereses poco comunes, tiene dificultades para relacionarse con sus compañeros.",
+      "status": "disponible",
+      "poster": "images/asset-85b4f090d141b962c672298f8f52bf84629f85683648f64f2010198fe91b1299.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "sources": [
+        {
+          "provider": "ww20.321moviesfree.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/drama/tPoYhCKHzhnnrOAPNsWZR-My-Dress-Up-Darling/7",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-d74d3d9b6ef9b110",
+      "type": "pelicula",
+      "title": "Your Name",
+      "alt_title": "Your Name (2016)",
+      "year": 2016,
+      "rating": 9.5,
+      "description": "Mitsuha Miyamizu es una estudiante que vive en un pequeño pueblo rural de Japón y sueña con abandonar su vida en el campo para trasladarse a Tokio. Por otro lado, Taki Tachibana es un estudiante que vive en Tokio y lleva una vida completamente diferente.",
+      "status": "disponible",
+      "poster": "images/asset-c5eba4bd610a7add78c18371cb714ab3fcf2c48327528f6e5319aa6f27b07593.webp",
+      "backdrop": null,
+      "categories": [
+        "Anime"
+      ],
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "sources": [
+        {
+          "provider": "peliculaplay.com",
+          "url": "https://peliculaplay.com/es/detail/movie/ESEQ0RbTV1IBiNJlTrH8C-Your-Name",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-6fb106794eadb748",
+      "type": "pelicula",
+      "title": "Logan: Wolverine",
+      "alt_title": "Logan (2017)",
+      "year": 2017,
+      "rating": 8.5,
+      "description": "En un futuro cercano, Logan vive alejado de la sociedad y trabaja como conductor para conseguir dinero. Sus habilidades regenerativas están desapareciendo y su cuerpo comienza a mostrar el desgaste de tantos años de combate.",
+      "status": "disponible",
+      "poster": "images/asset-6889a99dbefabd0a7fbfe2d7c4e6850e5f4924b1b36aae0e7cbe73a29b4389b7.jpg",
+      "backdrop": null,
+      "categories": [
+        "Drama"
+      ],
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "sources": [
+        {
+          "provider": "flixlat.com",
+          "url": "https://flixlat.com/es/detail/movie/VcJdPGdrh6OsHLCjDM5kA-Logan",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-c6960f94262716b1",
+      "type": "pelicula",
+      "title": "Los Increíbles",
+      "alt_title": "Los Increíbles (2004)",
+      "year": 2004,
+      "rating": 7.4,
+      "description": "Bob Parr, conocido como Mr. Incredible, fue uno de los superhéroes más importantes del mundo. Sin embargo, después de que las actividades de los superhéroes fueran prohibidas, tuvo que abandonar su vida de aventuras y comenzar una vida normal junto a su esposa Helen y sus tres hijos.",
+      "status": "disponible",
+      "poster": "images/asset-d37acd6e69e300205994eff10db91d5e41756c403962ee855b35e03887fdb48d.webp",
+      "backdrop": null,
+      "categories": [
+        "Animacion"
+      ],
+      "genres": [
+        "Accion",
+        "Comedia"
+      ],
+      "sources": [
+        {
+          "provider": "ww20.321moviesfree.com",
+          "url": "https://ww20.321moviesfree.com/es/detail/movie/zWaGklcUPN5EZKIfPOfSb-The-Incredibles",
+          "language": "Español Latino",
+          "audioVariant": "Doblaje Oficial",
+          "quality": "720p HD",
+          "subtitles": [
+            "Español"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-d467b272ac0bc4d8",
+      "type": "serie",
+      "title": "La Niñera",
+      "alt_title": "The Nanny (1993)",
+      "year": 1993,
+      "rating": 7.6,
+      "description": "Fran Fine es una joven de Queens, Nueva York, que trabaja vendiendo cosméticos puerta a puerta. Después de ser despedida por su novio y jefe, termina accidentalmente frente a la casa de Maxwell Sheffield, un adinerado productor de Broadway que acaba de enviudar.",
+      "status": "disponible",
+      "poster": "images/asset-f5dd7a1eb0bdf953310b2d71456b4a55737837f7a274088467e1bf877b277457.jpg",
+      "backdrop": null,
+      "categories": [
+        "Series"
+      ],
+      "genres": [
+        "Comedia"
+      ],
+      "sources": [
+        {
+          "provider": "latino.com",
+          "url": "https://latino.solo-latino.com/es/detail/drama/DcOZ84O7jKRT2XjcAPQAK-The-Nanny-Season-1/1",
           "language": "Español Latino",
           "audioVariant": "Doblaje Oficial",
           "quality": "720p HD",
